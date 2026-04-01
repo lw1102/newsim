@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tin Tức & Kinh Nghiệm Mua Sim Số Đẹp | SimVip.com</title>
+  <meta name="description" content="Cập nhật tin tức mới nhất về sim số đẹp, phong thủy sim, khuyến mãi và kinh nghiệm chọn sim từ SimVip.com.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/phongthuy.css">
+</head>
+<body>
+
+<div class="ticker-bar">
+  <div class="page-wrap" style="overflow:hidden">
+    <div class="ticker-inner">
+      <span>📰 Tin tức & kinh nghiệm mua sim số đẹp mới nhất 2026</span>
+      <span>🔥 Flash Sale – Giảm đến 30% sim số đẹp hôm nay</span>
+      <span>📰 Tin tức & kinh nghiệm mua sim số đẹp mới nhất 2026</span>
+      <span>🔥 Flash Sale – Giảm đến 30% sim số đẹp hôm nay</span>
+    </div>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="page-wrap">
+    <div class="header-top">
+      <a class="logo" href="index.html">
+        <div class="logo-badge">S</div>
+        <div class="logo-text"><strong>SimVip.com</strong><small>Kho Sim Số Đẹp #1 Việt Nam</small></div>
+      </a>
+      <div class="search-bar">
+        <input id="news-search" type="text" placeholder="Tìm kiếm bài viết...">
+        <button onclick="searchNews()">🔍</button>
+      </div>
+      <div class="header-actions">
+        <a href="#" class="btn-header">👤 Tài khoản</a>
+        <a href="#" class="btn-header primary">💳 Thanh toán</a>
+      </div>
+    </div>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">TRANG CHỦ</a></li>
+        <li><a href="#">THU MUA SIM</a></li>
+        <li><a href="#" class="nav-special">CẦM CỐ SIM</a></li>
+        <li><a href="#">SIM TRẢ GÓP 0%</a></li>
+        <li><a href="#">ĐỊNH GIÁ SIM</a></li>
+        <li><a href="simphongthuy.html">SIM PHONG THỦY</a></li>
+        <li><a href="tracuuphongthuy.html">XEM ĐẠI CÁT</a></li>
+        <li><a href="tintuc.html" class="active">TIN TỨC</a></li>
+        <li><a href="#">LIÊN HỆ</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="page-wrap news-page-wrap">
+  <div class="breadcrumb">
+    <a href="index.html">Trang chủ</a><span class="sep">›</span>
+    <span class="current">Tin Tức & Kinh Nghiệm</span>
+  </div>
+
+  <div class="news-page-layout">
+    <!-- MAIN -->
+    <main>
+      <!-- Page header -->
+      <div style="margin-bottom:20px">
+        <h1 style="font-size:24px;font-weight:900;margin-bottom:6px">📰 Tin Tức & Kinh Nghiệm Mua Sim</h1>
+        <p style="color:var(--muted);font-size:14px">Cập nhật thông tin mới nhất về sim số đẹp, phong thủy và khuyến mãi</p>
+      </div>
+
+      <!-- Category tabs -->
+      <div class="news-cat-tabs" id="cat-tabs"></div>
+
+      <!-- Featured article -->
+      <div id="featured-article"></div>
+
+      <!-- Articles grid -->
+      <div class="news-grid" id="news-grid"></div>
+
+      <!-- Pagination -->
+      <div class="pagination" id="news-pagination" style="margin-top:20px"></div>
+    </main>
+
+    <!-- SIDEBAR -->
+    <aside>
+      <!-- Popular posts -->
+      <div class="sb-r-card">
+        <div class="sb-r-title">🔥 Bài Viết Nổi Bật</div>
+        <div id="popular-posts" style="padding:6px 0"></div>
+      </div>
+
+      <!-- Flash sale widget -->
+      <div class="sb-r-card">
+        <div class="sb-r-title" style="background:linear-gradient(90deg,#7b0000,#cc0000)">⚡ Sim Flash Sale</div>
+        <div style="padding:10px 12px;display:flex;flex-direction:column;gap:8px" id="sidebar-flash-sims"></div>
+      </div>
+
+      <!-- Phong thuy CTA -->
+      <div style="background:linear-gradient(135deg,var(--navy),#2a1060);border-radius:var(--radius);padding:20px;text-align:center;box-shadow:var(--shadow)">
+        <div style="font-size:36px;margin-bottom:10px">🔮</div>
+        <h3 style="color:var(--gold);font-size:15px;font-weight:900;margin-bottom:8px">Sim Hợp Phong Thủy</h3>
+        <p style="color:rgba(255,255,255,.7);font-size:12.5px;margin-bottom:14px;line-height:1.6">Tìm sim phù hợp với ngày tháng năm sinh của bạn</p>
+        <a href="simphongthuy.html" style="display:block;padding:10px;background:linear-gradient(135deg,var(--gold),var(--gold-dark));color:var(--navy);border-radius:8px;font-weight:800;font-size:13px">✨ Tìm Sim Phong Thủy</a>
+      </div>
+
+      <!-- Tags -->
+      <div class="sb-r-card" style="margin-top:14px">
+        <div class="sb-r-title">🏷️ Chủ Đề</div>
+        <div style="padding:12px;display:flex;flex-wrap:wrap;gap:6px">
+          <a href="#" class="tag-pill">Sim đẹp</a>
+          <a href="#" class="tag-pill">Phong thủy</a>
+          <a href="#" class="tag-pill">Ngũ quý</a>
+          <a href="#" class="tag-pill">Viettel</a>
+          <a href="#" class="tag-pill">Mobifone</a>
+          <a href="#" class="tag-pill">Trả góp</a>
+          <a href="#" class="tag-pill">Khuyến mãi</a>
+          <a href="#" class="tag-pill">Kinh nghiệm</a>
+          <a href="#" class="tag-pill">Năm sinh</a>
+          <a href="#" class="tag-pill">Sim tứ quý</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<footer class="site-footer" style="margin-top:24px">
+  <div class="page-wrap">
+    <div class="footer-bottom" style="padding:16px 0">
+      <div>© 2026 <strong style="color:var(--gold)">SimVip.com</strong> – Tin Tức Sim Số Đẹp</div>
+      <div>Hotline: <a href="tel:0911000888" style="color:var(--gold)">0911.000.888</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/data.js"></script>
+<script>
+  const ICON_MAP = { '💼':'#1e3a5f', '🎉':'#7b0000', '👑':'#5b4100', '🌟':'#4a0080', '💳':'#003a70', '📱':'#005500', '📞':'#2a0040', '🔮':'#1a0040' };
+  const NEWS_PER_PAGE = 6;
+  let currentCat = 'Tất cả';
+  let currentPage = 1;
+  let filteredNews = [...NEWS];
+
+  function renderCatTabs() {
+    document.getElementById('cat-tabs').innerHTML = NEWS_CATEGORIES.map(c =>
+      `<button class="cat-tab${c===currentCat?' active':''}" onclick="filterCat('${c}')">${c}</button>`
+    ).join('');
+  }
+
+  function filterCat(cat) {
+    currentCat = cat;
+    currentPage = 1;
+    filteredNews = cat==='Tất cả' ? [...NEWS] : NEWS.filter(n=>n.category===cat);
+    renderCatTabs();
+    renderNews();
+  }
+
+  function searchNews() {
+    const q = document.getElementById('news-search').value.trim().toLowerCase();
+    filteredNews = q ? NEWS.filter(n=>n.title.toLowerCase().includes(q)||n.excerpt.toLowerCase().includes(q)) : [...NEWS];
+    currentPage = 1;
+    currentCat = 'Tất cả';
+    renderCatTabs();
+    renderNews();
+  }
+  document.getElementById('news-search').addEventListener('keydown', e=>{ if(e.key==='Enter') searchNews(); });
+
+  function renderNews() {
+    const total   = filteredNews.length;
+    const maxPage = Math.ceil(Math.max(1, total - 1) / NEWS_PER_PAGE); // first item is featured
+    currentPage   = Math.min(currentPage, Math.max(1, maxPage));
+
+    const featured = filteredNews[0];
+    const rest     = filteredNews.slice(1);
+    const slice    = rest.slice((currentPage-1)*NEWS_PER_PAGE, currentPage*NEWS_PER_PAGE);
+
+    // Featured
+    const featEl = document.getElementById('featured-article');
+    if(featured) {
+      const bg = ICON_MAP[featured.icon] || '#1a1a2e';
+      featEl.innerHTML = `
+        <div class="news-featured" onclick="window.location='chitiettin.html?id=${featured.id}'">
+          <div class="news-featured-img" style="background:linear-gradient(135deg,${bg},#2a1060)">${featured.icon}</div>
+          <div class="news-featured-body">
+            <span class="news-cat-badge">${featured.category}</span>
+            <h2>${featured.title}</h2>
+            <p class="excerpt">${featured.excerpt}</p>
+            <div class="news-featured-meta">
+              <span>📅 ${featured.date}</span>
+              <span>⏱️ ${featured.readTime} đọc</span>
+              <span style="color:var(--gold);font-weight:700">Đọc tiếp →</span>
+            </div>
+          </div>
+        </div>`;
+    } else { featEl.innerHTML = ''; }
+
+    // Grid
+    document.getElementById('news-grid').innerHTML = slice.map(n => {
+      const bg = ICON_MAP[n.icon] || '#1a1a2e';
+      return `<div class="news-card" onclick="window.location='chitiettin.html?id=${n.id}'">
+        <div class="news-card-img" style="background:linear-gradient(135deg,${bg},#2a1060)">${n.icon}</div>
+        <div class="news-card-body">
+          <span class="news-cat-badge" style="font-size:10px">${n.category}</span>
+          <h3>${n.title}</h3>
+          <p class="excerpt">${n.excerpt}</p>
+        </div>
+        <div class="news-card-meta">
+          <span>📅 ${n.date}</span>
+          <span>⏱️ ${n.readTime}</span>
+        </div>
+      </div>`;
+    }).join('');
+
+    if(slice.length===0 && !featured) {
+      document.getElementById('news-grid').innerHTML = '<div style="text-align:center;padding:40px;color:var(--muted);grid-column:1/-1">Không tìm thấy bài viết nào.</div>';
+    }
+
+    renderNewsPagination(maxPage);
+  }
+
+  function renderNewsPagination(total) {
+    const el = document.getElementById('news-pagination');
+    el.innerHTML = '';
+    if(total<=1) return;
+    ['‹ Trước', ...Array.from({length:total},(_,i)=>i+1), 'Tiếp ›'].forEach((p,idx)=>{
+      const btn = document.createElement('button');
+      btn.className = 'page-btn' + (p===currentPage?' active':'');
+      btn.textContent = p;
+      if(p==='‹ Trước') { btn.className='page-btn prev'; btn.disabled=currentPage<=1; btn.onclick=()=>{currentPage--;renderNews();window.scrollTo({top:200,behavior:'smooth'});}; }
+      else if(p==='Tiếp ›') { btn.className='page-btn next'; btn.disabled=currentPage>=total; btn.onclick=()=>{currentPage++;renderNews();window.scrollTo({top:200,behavior:'smooth'});}; }
+      else { btn.onclick=(()=>{const pg=p;return()=>{currentPage=pg;renderNews();window.scrollTo({top:200,behavior:'smooth'});}})(); }
+      el.appendChild(btn);
+    });
+  }
+
+  function renderPopular() {
+    document.getElementById('popular-posts').innerHTML = NEWS.slice(0,5).map(n=>`
+      <div class="news-item" onclick="window.location='chitiettin.html?id=${n.id}'" style="cursor:pointer">
+        <div class="news-dot"></div>
+        <div class="news-content">
+          <div class="news-title">${n.title}</div>
+          <div class="news-date">${n.date} · ${n.readTime}</div>
+        </div>
+      </div>`).join('');
+  }
+
+  function renderSidebarFlash() {
+    if(typeof SIM_DATA==='undefined') return;
+    const flash = SIM_DATA.filter(s=>s.isFlashSale).slice(0,4);
+    document.getElementById('sidebar-flash-sims').innerHTML = flash.map(s=>{
+      const net = NETWORKS[s.net]||{};
+      return `<div style="display:flex;align-items:center;justify-content:space-between;padding:8px 10px;background:#fafafa;border-radius:8px;border:1px solid var(--border);cursor:pointer;transition:var(--transition)" onclick="window.location='sim.html?id=${s.id}'" onmouseover="this.style.borderColor='var(--gold)'" onmouseout="this.style.borderColor='var(--border)'">
+        <div>
+          <div style="font-family:monospace;font-size:14px;font-weight:900;color:var(--blue)">${s.num}</div>
+          <div style="font-size:11px;color:${net.color};font-weight:700">${net.name}</div>
+        </div>
+        <div style="text-align:right">
+          <div style="font-size:13px;font-weight:800;color:var(--red)">${(s.price/1000000).toFixed(1)}tr₫</div>
+          <span class="badge badge-hot" style="font-size:9px">HOT</span>
+        </div>
+      </div>`;
+    }).join('');
+  }
+
+  renderCatTabs();
+  renderNews();
+  renderPopular();
+  renderSidebarFlash();
+</script>
+</body>
+</html>

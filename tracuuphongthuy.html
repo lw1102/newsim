@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tra Cứu Phong Thủy Sim Số – Phân Tích 5 Tiêu Chí | SimVip.com</title>
+  <meta name="description" content="Tra cứu phong thủy sim số điện thoại theo ngày tháng năm sinh. Phân tích chuyên sâu 5 tiêu chí: Âm Dương, Ngũ Hành, Cửu Tinh, Bát Quái, Dân Gian.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/phongthuy.css">
+</head>
+<body>
+
+<!-- TICKER -->
+<div class="ticker-bar">
+  <div class="page-wrap" style="overflow:hidden">
+    <div class="ticker-inner">
+      <span>🔮 Phân tích phong thủy sim số chuyên sâu – Miễn phí 100%</span>
+      <span>✅ Đánh giá theo 5 tiêu chí: Âm Dương, Ngũ Hành, Cửu Tinh, Bát Quái, Dân Gian</span>
+      <span>🔮 Phân tích phong thủy sim số chuyên sâu – Miễn phí 100%</span>
+      <span>✅ Đánh giá theo 5 tiêu chí: Âm Dương, Ngũ Hành, Cửu Tinh, Bát Quái, Dân Gian</span>
+    </div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="page-wrap">
+    <div class="header-top">
+      <a class="logo" href="index.html">
+        <div class="logo-badge">S</div>
+        <div class="logo-text">
+          <strong>SimVip.com</strong>
+          <small>Kho Sim Số Đẹp #1 Việt Nam</small>
+        </div>
+      </a>
+      <div class="search-bar">
+        <input type="text" id="sim-search-input" placeholder="Nhập số sim cần tra cứu...">
+        <button onclick="document.getElementById('pt-sim-input').value=document.getElementById('sim-search-input').value;analyze()">🔍</button>
+      </div>
+      <div class="header-actions">
+        <a href="#" class="btn-header">👤 Tài khoản</a>
+        <a href="#" class="btn-header primary">💳 Thanh toán</a>
+      </div>
+    </div>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">TRANG CHỦ</a></li>
+        <li><a href="#">THU MUA SIM</a></li>
+        <li><a href="#" class="nav-special">CẦM CỐ SIM</a></li>
+        <li><a href="#">SIM TRẢ GÓP 0%</a></li>
+        <li><a href="#">ĐỊNH GIÁ SIM</a></li>
+        <li><a href="simphongthuy.html">SIM PHONG THỦY</a></li>
+        <li><a href="tracuuphongthuy.html" class="active">XEM ĐẠI CÁT</a></li>
+        <li><a href="tintuc.html">TIN TỨC</a></li>
+        <li><a href="#">LIÊN HỆ</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- MAIN -->
+<div class="page-wrap pt-lookup-wrap">
+  <div class="breadcrumb">
+    <a href="index.html">Trang chủ</a><span class="sep">›</span>
+    <a href="simphongthuy.html">Sim Phong Thủy</a><span class="sep">›</span>
+    <span class="current">Tra Cứu Phong Thủy Sim</span>
+  </div>
+
+  <!-- Input card -->
+  <div class="pt-input-card">
+    <h1>🔍 Tra Cứu Phong Thủy Sim Số</h1>
+    <div class="subtitle">Nhập số sim và thông tin ngày sinh để phân tích chi tiết theo 5 tiêu chí phong thủy học</div>
+    <div class="pt-input-grid" style="grid-template-columns:2fr 1fr 1fr 1fr auto">
+      <div class="pt-field">
+        <label>📱 Số sim cần tra cứu</label>
+        <input type="text" id="pt-sim-input" placeholder="VD: 0975.322222 hoặc 0975322222">
+      </div>
+      <div class="pt-field">
+        <label>📅 Ngày tháng năm sinh</label>
+        <input type="date" id="pt-dob" max="2010-12-31">
+      </div>
+      <div class="pt-field">
+        <label>🕐 Giờ sinh</label>
+        <select id="pt-hour">
+          <option value="">-- Không rõ --</option>
+          <option value="ty">🐭 Tý (23–01h)</option>
+          <option value="suu">🐮 Sửu (01–03h)</option>
+          <option value="dan">🐯 Dần (03–05h)</option>
+          <option value="mao">🐰 Mão (05–07h)</option>
+          <option value="thin">🐲 Thìn (07–09h)</option>
+          <option value="ti">🐍 Tỵ (09–11h)</option>
+          <option value="ngo">🐴 Ngọ (11–13h)</option>
+          <option value="mui">🐑 Mùi (13–15h)</option>
+          <option value="than">🐵 Thân (15–17h)</option>
+          <option value="dau">🐓 Dậu (17–19h)</option>
+          <option value="tuat">🐶 Tuất (19–21h)</option>
+          <option value="hoi">🐷 Hợi (21–23h)</option>
+        </select>
+      </div>
+      <div class="pt-field">
+        <label>👤 Giới tính</label>
+        <div class="radio-group" style="padding-top:8px">
+          <label class="radio-label"><input type="radio" name="pt-gender" value="nam" checked> Nam</label>
+          <label class="radio-label"><input type="radio" name="pt-gender" value="nu"> Nữ</label>
+        </div>
+      </div>
+      <button class="btn-pt-find" onclick="analyze()">🔮 Phân Tích Ngay</button>
+    </div>
+  </div>
+
+  <div class="pt-lookup-grid">
+    <!-- LEFT: analysis -->
+    <div class="pt-analysis-area">
+
+      <!-- Placeholder -->
+      <div id="pt-placeholder" class="pt-placeholder" style="background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow)">
+        <div class="ph-icon">🔮</div>
+        <h3>Nhập Số Sim Để Tra Cứu Phong Thủy</h3>
+        <p>Điền số sim và ngày sinh vào form phía trên,<br>hệ thống sẽ phân tích chi tiết theo 5 tiêu chí phong thủy học.</p>
+      </div>
+
+      <!-- Result panel (hidden until analyze) -->
+      <div id="pt-result-panel" style="display:none">
+
+        <!-- Zodiac + score hero -->
+        <div id="zodiac-hero"></div>
+
+        <!-- Score hero -->
+        <div class="pt-score-hero" id="score-hero"></div>
+
+        <!-- Section 1: Âm Dương -->
+        <div class="pt-section-card">
+          <div class="pt-section-head">
+            <div class="pt-section-num">1</div>
+            <div class="pt-section-title-text">Âm Dương Tương Phối</div>
+            <div class="pt-section-pts"><span class="pts-val" id="s1-score">--</span><span class="pts-max">/20</span></div>
+          </div>
+          <div class="pt-section-body" id="s1-body"></div>
+        </div>
+
+        <!-- Section 2: Ngũ Hành -->
+        <div class="pt-section-card">
+          <div class="pt-section-head">
+            <div class="pt-section-num">2</div>
+            <div class="pt-section-title-text">Ngũ Hành Bản Mệnh</div>
+            <div class="pt-section-pts"><span class="pts-val" id="s2-score">--</span><span class="pts-max">/25</span></div>
+          </div>
+          <div class="pt-section-body" id="s2-body"></div>
+        </div>
+
+        <!-- Section 3: Cửu Tinh -->
+        <div class="pt-section-card">
+          <div class="pt-section-head">
+            <div class="pt-section-num">3</div>
+            <div class="pt-section-title-text">Cửu Tinh Đồ Pháp</div>
+            <div class="pt-section-pts"><span class="pts-val" id="s3-score">--</span><span class="pts-max">/20</span></div>
+          </div>
+          <div class="pt-section-body" id="s3-body"></div>
+        </div>
+
+        <!-- Section 4: Bát Quái -->
+        <div class="pt-section-card">
+          <div class="pt-section-head">
+            <div class="pt-section-num">4</div>
+            <div class="pt-section-title-text">Hành Quẻ Bát Quái</div>
+            <div class="pt-section-pts"><span class="pts-val" id="s4-score">--</span><span class="pts-max">/20</span></div>
+          </div>
+          <div class="pt-section-body" id="s4-body"></div>
+        </div>
+
+        <!-- Section 5: Dân Gian -->
+        <div class="pt-section-card">
+          <div class="pt-section-head">
+            <div class="pt-section-num">5</div>
+            <div class="pt-section-title-text">Quan Niệm Dân Gian</div>
+            <div class="pt-section-pts"><span class="pts-val" id="s5-score">--</span><span class="pts-max">/15</span></div>
+          </div>
+          <div class="pt-section-body" id="s5-body"></div>
+        </div>
+
+        <!-- Total score -->
+        <div id="total-bar"></div>
+
+        <!-- Buy CTA -->
+        <div id="buy-cta"></div>
+
+        <!-- Rating -->
+        <div style="text-align:center;margin-top:16px;color:var(--muted);font-size:13px">
+          Đánh giá bài viết: <span style="color:var(--gold);font-size:16px">★★★★★</span> (1 đánh giá)
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT SIDEBAR -->
+    <aside>
+      <div class="pt-sidebar-card">
+        <div class="pt-sidebar-title">🌟 Sim Hợp Mệnh (Ngũ Hành)</div>
+        <div class="pt-element-grid">
+          <a href="simphongthuy.html?element=kim" class="pt-el-btn kim"><span class="el-icon">⚱️</span>Kim</a>
+          <a href="simphongthuy.html?element=moc" class="pt-el-btn moc"><span class="el-icon">🌿</span>Mộc</a>
+          <a href="simphongthuy.html?element=thuy" class="pt-el-btn thuy"><span class="el-icon">💧</span>Thủy</a>
+          <a href="simphongthuy.html?element=hoa" class="pt-el-btn hoa"><span class="el-icon">🔥</span>Hỏa</a>
+          <a href="simphongthuy.html?element=tho" class="pt-el-btn tho"><span class="el-icon">🏔️</span>Thổ</a>
+        </div>
+      </div>
+
+      <div class="pt-sidebar-card">
+        <div class="pt-sidebar-title">🐉 Sim Hợp Tuổi</div>
+        <div class="pt-zodiac-grid" id="zodiac-grid"></div>
+      </div>
+
+      <div class="pt-sidebar-card">
+        <div class="pt-sidebar-title">📅 Sim Hợp Năm Sinh</div>
+        <div class="pt-year-grid" id="year-grid"></div>
+      </div>
+
+      <div class="pt-sidebar-card">
+        <div class="pt-sidebar-title">📖 Hướng Dẫn Đọc Kết Quả</div>
+        <div style="padding:12px;font-size:12.5px;color:var(--muted);line-height:1.7">
+          <p>🟢 <strong style="color:var(--green)">80–100 điểm:</strong> Đại Cát – Rất tốt</p>
+          <p>🔵 <strong style="color:var(--blue)">65–79 điểm:</strong> Cát – Tốt</p>
+          <p>🟡 <strong style="color:#f59e0b">45–64 điểm:</strong> Bình Hòa</p>
+          <p>🔴 <strong style="color:var(--red)">0–44 điểm:</strong> Không phù hợp</p>
+          <hr style="margin:10px 0;border:1px solid var(--border)">
+          <p>💡 Điểm cao nhất khi sim <strong>sinh mệnh</strong> (ngũ hành sim sinh ngũ hành bản mệnh).</p>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="site-footer" style="margin-top:24px">
+  <div class="page-wrap">
+    <div class="footer-bottom" style="padding:16px 0">
+      <div>© 2026 <strong style="color:var(--gold)">SimVip.com</strong> – Tra Cứu Phong Thủy Sim Số</div>
+      <div>Hotline: <a href="tel:0911000888" style="color:var(--gold)">0911.000.888</a></div>
+    </div>
+  </div>
+</footer>
+
+<!-- DETAIL MODAL -->
+<div id="modal-overlay" class="modal-overlay" onclick="closeDetail()"></div>
+<div id="detail-modal" class="detail-modal">
+  <div class="detail-overlay" onclick="closeDetail()"></div>
+  <div class="detail-box">
+    <div class="detail-header">
+      <div>
+        <div style="font-size:11px;color:rgba(255,255,255,.5);margin-bottom:4px;text-transform:uppercase">Đặt mua sim số đẹp</div>
+        <div class="detail-sim-num" id="d-num">--</div>
+        <div class="detail-sim-price" id="d-price">--</div>
+      </div>
+      <button class="btn-close-detail" onclick="closeDetail()">✕</button>
+    </div>
+    <div class="detail-body">
+      <div class="total-bar"><span class="total-label">💰 Tổng tiền:</span><span class="total-price" id="d-total">--</span></div>
+      <button class="btn-order-now" onclick="alert('Đặt mua thành công!')">🛒 MUA NGAY</button>
+    </div>
+  </div>
+</div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/phongthuy.js"></script>
+<script>
+  function fmtFull(n) { return n.toLocaleString('vi')+'₫'; }
+  function fmtPrice(n) { return n>=1000000?(n/1000000).toLocaleString('vi',{maximumFractionDigits:2})+'tr':(n/1000).toLocaleString('vi')+'k'; }
+  function savePct(o,p) { return Math.round((o-p)/o*100); }
+
+  /* ===== SIDEBAR GRIDS ===== */
+  function renderSidebarGrids() {
+    const zg = document.getElementById('zodiac-grid');
+    zg.innerHTML = PT.CHI_ORDER.map((c,i)=>
+      `<a href="simphongthuy.html?chi=${PT.CHI_SLUG[i]}" class="pt-zodiac-btn">${PT.CHI_ICONS[i]} ${c}</a>`
+    ).join('');
+    const yg = document.getElementById('year-grid');
+    let h='';
+    for(let y=1950;y<=2029;y++){
+      const el=PT.CAN_ELEMENT[PT.CAN_ORDER[((y-4)%10+10)%10]];
+      h+=`<a href="simphongthuy.html?dob=${y}-06-15" class="pt-year-btn ${el}">${y}</a>`;
+    }
+    yg.innerHTML=h;
+  }
+
+  /* ===== ANALYZE ===== */
+  function analyze() {
+    const simRaw = document.getElementById('pt-sim-input').value.trim();
+    const dob    = document.getElementById('pt-dob').value;
+    const gender = document.querySelector('input[name="pt-gender"]:checked').value;
+    if(!simRaw) { alert('Vui lòng nhập số sim cần tra cứu'); return; }
+    if(!dob)    { alert('Vui lòng nhập ngày tháng năm sinh'); return; }
+
+    const digits = simRaw.replace(/\D/g,'');
+    if(digits.length < 9) { alert('Số sim không hợp lệ (cần ít nhất 9 chữ số)'); return; }
+
+    const [y,m,d] = dob.split('-').map(Number);
+    const result  = PT.scoreSim(simRaw, { year:y, month:m, day:d, gender });
+    const birth   = result.birth;
+    const elCfg   = PT.EL_CLR[birth.element] || {};
+    const loShu   = PT.getPersonalLoShu(y, gender);
+
+    document.getElementById('pt-placeholder').style.display   = 'none';
+    document.getElementById('pt-result-panel').style.display  = 'block';
+
+    /* ---- Zodiac hero ---- */
+    document.getElementById('zodiac-hero').innerHTML = `
+      <div class="zodiac-result-card" style="background:linear-gradient(135deg,${elCfg.bg||'#f0f8ff'},white);border:2px solid ${elCfg.border||'#ccc'};margin-bottom:14px">
+        <div class="zodiac-icon-large">${birth.icon}</div>
+        <div class="zodiac-info">
+          <h2 style="color:${elCfg.color}">Tuổi ${birth.animal} – ${birth.can} ${birth.chi}</h2>
+          <div class="z-row">
+            <div class="z-item"><label>Thân chủ</label><span>Sinh ngày ${d}/${m}/${y}</span></div>
+            <div class="z-item"><label>Âm lịch</label><span>${d}/${m}/${y-1} (ước tính)</span></div>
+            <div class="z-item"><label>Bản mệnh</label>
+              <span class="zodiac-el-badge" style="color:${elCfg.color};border-color:${elCfg.border};background:${elCfg.bg}">${elCfg.icon} ${PT.EL_VI[birth.element]}</span>
+            </div>
+            <div class="z-item"><label>Năm con chủ</label><span>${birth.icon} Bình ${birth.chi}</span></div>
+          </div>
+        </div>
+      </div>`;
+
+    /* ---- Score hero ---- */
+    const sc = result.total;
+    const scoreColor = sc>=80?'#ffd700':sc>=65?'#86efac':sc>=45?'#fed7aa':'#fca5a5';
+    document.getElementById('score-hero').innerHTML = `
+      <div class="pt-score-ring">
+        <span class="pt-score-number">${sc}</span>
+        <span class="pt-score-denom">/100</span>
+      </div>
+      <div class="pt-score-info">
+        <div class="pt-score-sim-display">${simRaw}</div>
+        <div class="pt-score-verdict ${result.verdictCls}">${result.verdict}</div>
+        <div class="pt-score-desc">${result.verdictDesc}</div>
+        <div class="pt-score-breakdown">
+          ${[['Âm Dương',result.sections.s1.score,20],
+             ['Ngũ Hành',result.sections.s2.score,25],
+             ['Cửu Tinh',result.sections.s3.score,20],
+             ['Bát Quái',result.sections.s4.score,20],
+             ['Dân Gian',result.sections.s5.score,15]].map(([l,v,mx])=>`
+            <div class="pt-score-seg">
+              <label>${l}</label>
+              <span class="seg-val">${v}</span><span class="seg-max">/${mx}</span>
+              <div class="seg-bar"><div class="seg-fill" style="width:${Math.round(v/mx*100)}%"></div></div>
+            </div>`).join('')}
+        </div>
+      </div>`;
+
+    /* ---- Section 1: Âm Dương ---- */
+    const s1 = result.sections.s1;
+    document.getElementById('s1-score').textContent = s1.score;
+    const adCls = s1.score>=18?'good':s1.score>=12?'neutral':'bad';
+    document.getElementById('s1-body').innerHTML = `
+      <div class="pt-digit-row">
+        ${s1.digits.map(x=>`<div class="pt-digit-chip ${x.type}" title="${x.type==='duong'?'Dương (lẻ)':'Âm (chẵn)'}">${x.d}</div>`).join('')}
+      </div>
+      <div style="display:flex;gap:16px;margin-bottom:12px;flex-wrap:wrap">
+        <div style="flex:1;background:#fff0f5;border-radius:8px;padding:10px 14px;border:1px solid #ffccdd">
+          <div style="font-size:11px;color:#c0004c;font-weight:700;text-transform:uppercase;margin-bottom:2px">Số Dương (Lẻ)</div>
+          <div style="font-size:24px;font-weight:900;color:#ef4444">${s1.odd}</div>
+          <div style="font-size:11px;color:#c0004c">${Math.round(s1.odd/s1.total*100)}% tổng số</div>
+        </div>
+        <div style="flex:1;background:#f0f5ff;border-radius:8px;padding:10px 14px;border:1px solid #ccdeff">
+          <div style="font-size:11px;color:#0050c0;font-weight:700;text-transform:uppercase;margin-bottom:2px">Số Âm (Chẵn)</div>
+          <div style="font-size:24px;font-weight:900;color:#3b82f6">${s1.even}</div>
+          <div style="font-size:11px;color:#0050c0">${Math.round(s1.even/s1.total*100)}% tổng số</div>
+        </div>
+        <div style="flex:1;background:#f0fff4;border-radius:8px;padding:10px 14px;border:1px solid #b9e8c8">
+          <div style="font-size:11px;color:#006630;font-weight:700;text-transform:uppercase;margin-bottom:2px">Đánh Giá</div>
+          <div style="font-size:16px;font-weight:900;color:var(--green)">${s1.verdict}</div>
+        </div>
+      </div>
+      <div class="pt-analysis-block ${adCls}">
+        <h4>1.1. Dây số &nbsp; <span style="font-size:12px;background:rgba(0,0,0,.08);padding:2px 8px;border-radius:10px">${s1.score>=18?1:s1.score>=12?0.8:0.5} điểm</span></h4>
+        <p>Có ${s1.odd} số mang Dương, chiếm ${Math.round(s1.odd/s1.total*100)}%</p>
+        <p>Có ${s1.even} số mang Âm, chiếm ${Math.round(s1.even/s1.total*100)}%</p>
+        <p>${s1.desc}</p>
+      </div>
+      <div class="pt-analysis-block neutral">
+        <h4>1.2. Vượng &nbsp; <span style="font-size:12px;background:rgba(0,0,0,.08);padding:2px 8px;border-radius:10px">1 điểm</span></h4>
+        <p>Người sinh năm ${birth.chi}, thuộc ${birth.can === 'Giáp'||birth.can==='Ất'?'Dương':'Âm'} Hành. Dây số ${s1.odd>s1.even?'Dương vượng':'Âm vượng'} – ${s1.odd>=s1.even?'rất tốt với thân chủ':'cần cân bằng thêm'}.</p>
+      </div>`;
+
+    /* ---- Section 2: Ngũ Hành ---- */
+    const s2 = result.sections.s2;
+    document.getElementById('s2-score').textContent = s2.score;
+    const nguEl = PT.EL_CLR[s2.personEl]||{}, simEl = PT.EL_CLR[s2.simEl]||{};
+    const s2Cls = s2.rel.type==='sinh_me'?'good':s2.rel.type==='khac_me'?'bad':'neutral';
+    document.getElementById('s2-body').innerHTML = `
+      <p style="font-size:13px;color:var(--muted);margin-bottom:12px">Theo triết học cổ Trung Hoa, số vận đều phát sinh từ bản nguyên tứ cơ. Mỗi chữ số mang năng lượng của một trong 5 hành.</p>
+      <div class="pt-digit-row">
+        ${s2.digitEls.map(x=>{const ec=PT.EL_CLR[x.el]||{};return`<div class="pt-digit-chip ${x.el}" title="${PT.EL_VI[x.el]}">${x.d}</div>`}).join('')}
+      </div>
+      <div style="display:flex;gap:10px;margin-bottom:14px;flex-wrap:wrap">
+        <div style="flex:1;min-width:120px;padding:12px;background:${nguEl.bg};border-radius:10px;border:1.5px solid ${nguEl.border};text-align:center">
+          <div style="font-size:11px;color:${nguEl.color};font-weight:700;text-transform:uppercase;margin-bottom:4px">Mệnh bản thân</div>
+          <div style="font-size:20px">${nguEl.icon}</div>
+          <div style="font-size:16px;font-weight:900;color:${nguEl.color}">${PT.EL_VI[s2.personEl]}</div>
+        </div>
+        <div style="display:flex;align-items:center;font-size:22px;color:var(--muted)">→</div>
+        <div style="flex:1;min-width:120px;padding:12px;background:${simEl.bg};border-radius:10px;border:2px solid ${s2.rel.color};text-align:center">
+          <div style="font-size:11px;color:${simEl.color};font-weight:700;text-transform:uppercase;margin-bottom:4px">Hành của sim</div>
+          <div style="font-size:20px">${simEl.icon}</div>
+          <div style="font-size:16px;font-weight:900;color:${simEl.color}">${PT.EL_VI[s2.simEl]}</div>
+        </div>
+        <div style="flex:2;min-width:160px;padding:12px;border-radius:10px;border:1.5px solid ${s2.rel.color};background:${s2.rel.color}11">
+          <div style="font-size:11px;color:${s2.rel.color};font-weight:700;text-transform:uppercase;margin-bottom:4px">Tương quan</div>
+          <div style="font-size:15px;font-weight:900;color:${s2.rel.color}">${s2.rel.label}</div>
+          <div style="font-size:12px;color:var(--muted);margin-top:4px;line-height:1.5">${s2.rel.desc}</div>
+        </div>
+      </div>
+      <div class="pt-analysis-block ${s2Cls}">
+        <h4>2.1. Ngũ hành của thân chủ &nbsp;<span style="font-size:12px;background:rgba(0,0,0,.08);padding:2px 8px;border-radius:10px">1 điểm</span></h4>
+        <p>Ngũ hành của thân chủ: <strong style="color:${nguEl.color}">${PT.EL_VI[s2.personEl]}</strong></p>
+        <p>Ngũ hành của dây số: <strong style="color:${simEl.color}">${PT.EL_VI[s2.simEl]}</strong></p>
+        <p>Dây số ${s2.matchBonus>0?'tương hợp':'không tương hợp'} với mệnh thân chủ, ${s2.rel.label.toLowerCase()}.</p>
+      </div>
+      <div class="pt-analysis-block ${s2Cls}">
+        <h4>2.2. Ngũ hành sinh khắc trong dây số &nbsp;<span style="font-size:12px;background:rgba(0,0,0,.08);padding:2px 8px;border-radius:10px">1 điểm</span></h4>
+        <div class="pt-digit-row" style="margin-bottom:8px">
+          ${s2.digitEls.map(x=>{const ec=PT.EL_CLR[x.el]||{};return`<div style="width:32px;height:32px;border-radius:7px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:15px;background:${ec.bg};border:1.5px solid ${ec.border||'#ccc'};color:${ec.color}">${x.d}</div>`}).join('')}
+        </div>
+        <p>Theo chiều từ trái sang phải (chiều thuận phát triển), xây ra ${s2.matchBonus} quan hệ sinh và ${s2.badPenalty} quan hệ tương khắc.</p>
+      </div>`;
+
+    /* ---- Section 3: Cửu Tinh Lo Shu ---- */
+    const s3 = result.sections.s3;
+    document.getElementById('s3-score').textContent = s3.score;
+    document.getElementById('s3-body').innerHTML = `
+      <p style="font-size:13px;color:var(--muted);margin-bottom:14px">Chúng ta đang ở thời kỳ Hạ Nguyên, vận ${loShu} từ năm 2004 – 2023. So Bát bạch quản nơi số 8 là vượng khí. Sao Bát Bạch nhập Trung cung của Cửu tinh đồ, chi nó có tác động mạnh mẽ nhất và chi phối toàn bộ đồ cầu.</p>
+      <div style="margin-bottom:6px;font-size:12.5px;color:var(--muted)">Đánh giá: <strong>${s3.triplePaths>0?s3.triplePaths+' đường hoạt động':'Chưa có đường hoạt động'}</strong></div>
+      <div class="pt-loshu-wrap">
+        <div class="pt-loshu-grid">
+          ${s3.grid.map(row=>row.map(cell=>`
+            <div class="pt-loshu-cell${cell.count>0?' has-count':''}${cell.isMissing?' missing':''}${cell.isPersonal?' personal':''}">
+              <span class="lc-num">${cell.num}</span>
+              <span class="lc-count">${cell.count>0?'×'+cell.count:'—'}</span>
+            </div>`).join('')).join('')}
+        </div>
+      </div>
+      <div style="display:flex;gap:8px;justify-content:center;margin:10px 0;font-size:12px;color:var(--muted);flex-wrap:wrap">
+        <span>🟡 Vàng = Số có trong sim</span>
+        <span>🔴 Đỏ = Số còn thiếu</span>
+        <span>⭐ Viền vàng đậm = Cung phi cá nhân (${loShu})</span>
+      </div>
+      <div class="pt-analysis-block ${s3.personalOk?'good':'neutral'}">
+        <p>Số cung phi cá nhân của thân chủ là <strong>${loShu}</strong> – ${s3.personalOk?'✅ Có mặt trong sim, rất tốt!':'⚠️ Không có trong sim.'}</p>
+        ${s3.missing.length>0?`<p>Các số còn thiếu: <strong>${s3.missing.join(', ')}</strong> – ${s3.missing.length<=3?'Thiếu ít, vẫn tốt.':'Thiếu nhiều, ảnh hưởng một phần.'}</p>`:'<p>✅ Đầy đủ tất cả các số 1–9 trong sim.</p>'}
+      </div>`;
+
+    /* ---- Section 4: Bát Quái ---- */
+    const s4 = result.sections.s4;
+    document.getElementById('s4-score').textContent = s4.score;
+    const st = s4.simTri, ut = s4.userTri;
+    const stEl = PT.EL_CLR[st.el]||{}, utEl = PT.EL_CLR[ut.el]||{};
+    document.getElementById('s4-body').innerHTML = `
+      <div class="pt-trigram-row">
+        <div class="pt-trigram-box" style="border-color:${stEl.border||'#ccc'};background:${stEl.bg}">
+          <div class="pt-trigram-symbol" style="color:${stEl.color}">${st.symbol}</div>
+          <div class="pt-trigram-name" style="color:${stEl.color}">Quẻ ${st.name}</div>
+          <div class="pt-trigram-el" style="color:${stEl.color}">${PT.EL_VI[st.el]} · ${st.dir}</div>
+          <div class="pt-trigram-desc">${st.meaning}</div>
+        </div>
+        <div class="pt-trigram-box" style="border-color:${utEl.border||'#ccc'};background:${utEl.bg}">
+          <div class="pt-trigram-symbol" style="color:${utEl.color}">${ut.symbol}</div>
+          <div class="pt-trigram-name" style="color:${utEl.color}">Quẻ ${ut.name} (Cung phi ${loShu})</div>
+          <div class="pt-trigram-el" style="color:${utEl.color}">${PT.EL_VI[ut.el]} · ${ut.dir}</div>
+          <div class="pt-trigram-desc">${ut.meaning}</div>
+        </div>
+      </div>
+      <div class="pt-analysis-block ${s4.rel.type==='sinh_me'||s4.rel.type==='tuong_hoa'?'good':s4.rel.type==='khac_me'?'bad':'neutral'}">
+        <h4>4.1. Quẻ chủ (${s4.simTriNum}) ${st.symbol} &nbsp;<span style="font-size:12px;background:rgba(0,0,0,.08);padding:2px 8px;border-radius:10px">2 điểm</span></h4>
+        <p>${s4.desc1}</p>
+        <p>Quẻ mang ý nghĩa: <em>${st.meaning.toLowerCase()}</em></p>
+      </div>
+      <div class="pt-analysis-block neutral">
+        <h4>4.2. Quẻ hộ (${s4.userTriNum}) ${ut.symbol} &nbsp;<span style="font-size:12px;background:rgba(0,0,0,.08);padding:2px 8px;border-radius:10px">2 điểm</span></h4>
+        <p>${s4.desc2}</p>
+        <p><strong>Tương quan:</strong> ${s4.rel.label} – ${s4.rel.desc}</p>
+      </div>`;
+
+    /* ---- Section 5: Dân Gian ---- */
+    const s5 = result.sections.s5;
+    document.getElementById('s5-score').textContent = s5.score;
+    document.getElementById('s5-body').innerHTML = `
+      <div class="pt-folk-list">
+        ${s5.items.map(it=>`
+          <div class="pt-folk-item ${it.good?'good':'bad'}">
+            <span class="fi-icon">${it.good?'✅':'⚠️'}</span>
+            <span>${it.text}</span>
+          </div>`).join('') || '<div class="pt-analysis-block neutral"><p>Không có đặc điểm nổi bật.</p></div>'}
+      </div>
+      <div style="margin-top:12px">
+        <div class="pt-analysis-block ${s5.score>=10?'good':s5.score>=6?'neutral':'bad'}">
+          <h4>5.1. Tổng nút dây số &nbsp;<span style="font-size:12px;background:rgba(0,0,0,.08);padding:2px 8px;border-radius:10px">1 điểm</span></h4>
+          <p>Tổng số nút của dây số là <strong>${result.digits.reduce((a,b)=>a+b,0)}</strong> = <strong>${PT.digitalRoot(result.digits.reduce((a,b)=>a+b,0))}</strong> – ${[8,9,6].includes(PT.digitalRoot(result.digits.reduce((a,b)=>a+b,0)))?'Dây số rất đẹp, đại lộc':'Tổng nút trung bình'}.</p>
+        </div>
+        <div class="pt-analysis-block neutral">
+          <h4>5.2. Số độc biệt &nbsp;<span style="font-size:12px;background:rgba(0,0,0,.08);padding:2px 8px;border-radius:10px">0.5 điểm</span></h4>
+          <p>Đánh giá tổng: <strong>${s5.verdict}</strong></p>
+        </div>
+      </div>`;
+
+    /* ---- Total bar ---- */
+    const totalCls = sc>=80?'dai-cat':sc>=65?'cat':sc>=45?'binh':'hung';
+    const totalColor = sc>=80?'#d4af37':sc>=65?'#22c55e':sc>=45?'#f59e0b':'#ef4444';
+    document.getElementById('total-bar').innerHTML = `
+      <div class="pt-total-bar ${totalCls}">
+        <div>
+          <div class="pt-total-label">Tổng điểm</div>
+          <div class="pt-total-score" style="color:${totalColor}">${sc} điểm</div>
+        </div>
+        <div class="pt-total-desc">${result.verdictDesc}</div>
+        <div style="font-size:24px">${sc>=80?'🌟':sc>=65?'✅':sc>=45?'⚖️':'⚠️'}</div>
+      </div>`;
+
+    /* ---- Buy CTA ---- */
+    const matchedSim = SIM_DATA.find(s => s.num.replace(/\D/g,'') === digits);
+    if(matchedSim) {
+      const net = NETWORKS[matchedSim.net]||{}, type=SIM_TYPES[matchedSim.type]||{};
+      document.getElementById('buy-cta').innerHTML = `
+        <div class="sb-r-card">
+          <div class="sb-r-title">🛒 Đặt Mua Sim Này</div>
+          <div class="pt-buy-cta-card">
+            <div style="font-size:18px">${elCfg.icon||'📱'}</div>
+            <div class="pt-buy-cta-sim">
+              <div class="pt-buy-cta-num">${matchedSim.num}</div>
+              <div style="display:flex;align-items:center;gap:8px;margin-top:2px">
+                <span class="net-badge" style="background:${net.bg};color:${net.color};border:1px solid ${net.color}33">${net.name}</span>
+                <span class="tag-pill">${type.label||''}</span>
+              </div>
+              <div class="pt-buy-cta-price">${fmtFull(matchedSim.price)}</div>
+            </div>
+            <div class="pt-buy-cta-actions">
+              <a href="sim.html?id=${matchedSim.id}" class="btn-pt-detail">Chi tiết</a>
+              <button class="btn-pt-buy" onclick="openDetail(${matchedSim.id})">🛒 Mua ngay</button>
+            </div>
+          </div>
+        </div>
+        <div style="text-align:center;margin-top:10px">
+          <a href="simphongthuy.html?dob=${dob}&gender=${gender}" class="btn-header" style="display:inline-flex;padding:10px 20px;background:linear-gradient(135deg,var(--navy),#2a1060);color:var(--gold);border-radius:10px;font-weight:700;font-size:13px">🌟 Xem thêm sim hợp mệnh ${PT.EL_VI[birth.element]}</a>
+        </div>`;
+    } else {
+      document.getElementById('buy-cta').innerHTML = `
+        <div style="text-align:center;padding:16px;background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow)">
+          <p style="font-size:13.5px;color:var(--muted);margin-bottom:12px">Sim này chưa có trong kho. Hãy tìm sim phù hợp khác:</p>
+          <a href="simphongthuy.html?dob=${dob}&gender=${gender}" class="btn-order-now" style="display:inline-block;text-align:center;max-width:320px">🌟 Xem thêm sim hợp mệnh ${PT.EL_VI[birth.element]}</a>
+        </div>`;
+    }
+
+    window.scrollTo({ top: 350, behavior:'smooth' });
+  }
+
+  /* ===== DETAIL MODAL ===== */
+  function openDetail(id) {
+    const s=SIM_DATA.find(x=>x.id===id); if(!s) return;
+    document.getElementById('d-num').textContent  = s.num;
+    document.getElementById('d-price').innerHTML  = fmtFull(s.price)+' <small style="text-decoration:line-through;color:rgba(255,255,255,.5)">'+fmtFull(s.origPrice)+'</small>';
+    document.getElementById('d-total').textContent= fmtFull(s.price);
+    document.getElementById('detail-modal').classList.add('open');
+    document.body.style.overflow='hidden';
+  }
+  function closeDetail() {
+    document.getElementById('detail-modal').classList.remove('open');
+    document.body.style.overflow='';
+  }
+
+  /* ===== INIT ===== */
+  renderSidebarGrids();
+  const urlP = new URLSearchParams(location.search);
+  if(urlP.get('sim')) {
+    document.getElementById('pt-sim-input').value = urlP.get('sim');
+    if(urlP.get('dob'))    document.getElementById('pt-dob').value = urlP.get('dob');
+    if(urlP.get('gender')) document.querySelector(`input[name="pt-gender"][value="${urlP.get('gender')}"]`).checked=true;
+    if(urlP.get('dob')) analyze();
+  }
+</script>
+</body>
+</html>

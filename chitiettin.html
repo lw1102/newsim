@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title id="page-title">Chi Tiết Bài Viết | SimVip.com</title>
+  <meta name="description" id="page-desc" content="Tin tức và kinh nghiệm mua sim số đẹp tại SimVip.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/phongthuy.css">
+</head>
+<body>
+
+<div class="ticker-bar">
+  <div class="page-wrap" style="overflow:hidden">
+    <div class="ticker-inner">
+      <span>📰 Tin tức & kinh nghiệm mua sim số đẹp mới nhất 2026</span>
+      <span>🔥 Flash Sale – Giảm đến 30% sim số đẹp hôm nay</span>
+      <span>📰 Tin tức & kinh nghiệm mua sim số đẹp mới nhất 2026</span>
+      <span>🔥 Flash Sale – Giảm đến 30% sim số đẹp hôm nay</span>
+    </div>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="page-wrap">
+    <div class="header-top">
+      <a class="logo" href="index.html">
+        <div class="logo-badge">S</div>
+        <div class="logo-text"><strong>SimVip.com</strong><small>Kho Sim Số Đẹp #1 Việt Nam</small></div>
+      </a>
+      <div class="search-bar">
+        <input type="text" placeholder="Nhập số sim cần tìm...">
+        <button onclick="window.location='index.html'">🔍</button>
+      </div>
+      <div class="header-actions">
+        <a href="#" class="btn-header">👤 Tài khoản</a>
+        <a href="#" class="btn-header primary">💳 Thanh toán</a>
+      </div>
+    </div>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">TRANG CHỦ</a></li>
+        <li><a href="#">THU MUA SIM</a></li>
+        <li><a href="#" class="nav-special">CẦM CỐ SIM</a></li>
+        <li><a href="#">SIM TRẢ GÓP 0%</a></li>
+        <li><a href="#">ĐỊNH GIÁ SIM</a></li>
+        <li><a href="simphongthuy.html">SIM PHONG THỦY</a></li>
+        <li><a href="tracuuphongthuy.html">XEM ĐẠI CÁT</a></li>
+        <li><a href="tintuc.html" class="active">TIN TỨC</a></li>
+        <li><a href="#">LIÊN HỆ</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="page-wrap article-page-wrap">
+  <div class="breadcrumb" id="breadcrumb">
+    <a href="index.html">Trang chủ</a><span class="sep">›</span>
+    <a href="tintuc.html">Tin Tức</a><span class="sep">›</span>
+    <span class="current" id="bc-title">Đang tải...</span>
+  </div>
+
+  <div class="article-layout">
+    <!-- ARTICLE -->
+    <div>
+      <!-- Hero image -->
+      <div class="article-hero" id="article-hero">📰</div>
+
+      <div class="article-main">
+        <div class="article-header">
+          <div style="margin-bottom:10px">
+            <span class="news-cat-badge" id="article-cat">Chuyên mục</span>
+          </div>
+          <h1 id="article-title">Đang tải bài viết...</h1>
+          <div class="article-meta-bar">
+            <span>👤 Biên tập viên SimVip.com</span>
+            <span id="article-date">📅 --/--/----</span>
+            <span id="article-readtime">⏱️ -- phút đọc</span>
+            <span>👁️ <span id="view-count">1,248</span> lượt xem</span>
+          </div>
+        </div>
+
+        <!-- Article content -->
+        <div class="article-content" id="article-content">
+          <p style="color:var(--muted)">Đang tải nội dung...</p>
+        </div>
+
+        <!-- Share bar -->
+        <div class="article-share">
+          <span>Chia sẻ:</span>
+          <button class="btn-share fb" onclick="alert('Chia sẻ Facebook!')">📘 Facebook</button>
+          <button class="btn-share zalo" onclick="alert('Chia sẻ Zalo!')">💬 Zalo</button>
+          <button class="btn-share copy" id="copy-btn" onclick="copyLink()">🔗 Sao chép link</button>
+        </div>
+
+        <!-- Related articles -->
+        <div class="related-section">
+          <h3>📚 Bài Viết Liên Quan</h3>
+          <div class="related-list" id="related-list"></div>
+        </div>
+      </div>
+
+      <!-- Comment section UI -->
+      <div style="background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px;margin-top:14px">
+        <h3 style="font-size:16px;font-weight:800;margin-bottom:14px">💬 Bình Luận</h3>
+        <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:16px">
+          <input type="text" placeholder="Họ và tên" style="padding:10px 13px;border:1.5px solid var(--border);border-radius:8px;font-family:inherit;font-size:13px;outline:none">
+          <textarea placeholder="Nội dung bình luận..." rows="3" style="padding:10px 13px;border:1.5px solid var(--border);border-radius:8px;font-family:inherit;font-size:13px;outline:none;resize:vertical"></textarea>
+          <button onclick="alert('Bình luận đã được gửi, chờ duyệt!')" style="align-self:flex-end;padding:10px 24px;background:linear-gradient(135deg,var(--gold),var(--gold-dark));color:var(--navy);border-radius:8px;font-weight:700;font-size:13px;cursor:pointer">Gửi bình luận</button>
+        </div>
+        <!-- Sample comment -->
+        <div style="display:flex;gap:10px;padding:12px;background:#f8f9fa;border-radius:8px">
+          <div style="width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--gold-dark));display:flex;align-items:center;justify-content:center;font-weight:800;color:var(--navy);flex-shrink:0">A</div>
+          <div>
+            <div style="font-weight:700;font-size:13px">Anh Minh Tuấn <span style="color:var(--muted);font-weight:400;font-size:12px">· 2 giờ trước</span></div>
+            <div style="font-size:13px;color:var(--muted);margin-top:3px">Bài viết rất hay và bổ ích! Tôi đã tìm được sim phong thủy hợp với mình nhờ hướng dẫn này. Cảm ơn SimVip! ⭐⭐⭐⭐⭐</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SIDEBAR -->
+    <aside>
+      <!-- Hot news -->
+      <div class="sb-r-card">
+        <div class="sb-r-title">🔥 Bài Viết Nổi Bật</div>
+        <div id="sidebar-news" style="padding:6px 0"></div>
+      </div>
+
+      <!-- Flash sims widget -->
+      <div class="sb-r-card">
+        <div class="sb-r-title" style="background:linear-gradient(90deg,#7b0000,#cc0000)">⚡ Sim Flash Sale</div>
+        <div style="padding:10px 12px;display:flex;flex-direction:column;gap:8px" id="sidebar-sims"></div>
+        <div style="padding:0 12px 12px;text-align:center">
+          <a href="index.html" style="font-size:12.5px;color:var(--blue);font-weight:700">Xem tất cả sim →</a>
+        </div>
+      </div>
+
+      <!-- Phong thuy CTA -->
+      <div style="background:linear-gradient(135deg,var(--navy),#2a1060);border-radius:var(--radius);padding:20px;text-align:center;box-shadow:var(--shadow);margin-bottom:14px">
+        <div style="font-size:36px;margin-bottom:8px">🔮</div>
+        <h3 style="color:var(--gold);font-size:15px;font-weight:900;margin-bottom:6px">Tra Cứu Phong Thủy Sim</h3>
+        <p style="color:rgba(255,255,255,.65);font-size:12px;margin-bottom:12px;line-height:1.6">Kiểm tra điểm phong thủy của bất kỳ số sim nào theo ngày sinh của bạn</p>
+        <a href="tracuuphongthuy.html" style="display:block;padding:10px;background:linear-gradient(135deg,var(--gold),var(--gold-dark));color:var(--navy);border-radius:8px;font-weight:800;font-size:13px;margin-bottom:8px">🔍 Tra Cứu Ngay</a>
+        <a href="simphongthuy.html" style="display:block;padding:8px;background:rgba(255,255,255,.1);color:rgba(255,255,255,.8);border-radius:8px;font-weight:600;font-size:12px">✨ Tìm Sim Hợp Mệnh</a>
+      </div>
+
+      <!-- Tags -->
+      <div class="sb-r-card">
+        <div class="sb-r-title">🏷️ Từ Khóa</div>
+        <div style="padding:12px;display:flex;flex-wrap:wrap;gap:5px">
+          <a href="#" class="tag-pill" style="font-size:11px">Sim đẹp</a>
+          <a href="#" class="tag-pill" style="font-size:11px">Phong thủy</a>
+          <a href="#" class="tag-pill" style="font-size:11px">Ngũ quý</a>
+          <a href="#" class="tag-pill" style="font-size:11px">Viettel 2026</a>
+          <a href="#" class="tag-pill" style="font-size:11px">Mobifone</a>
+          <a href="#" class="tag-pill" style="font-size:11px">Trả góp 0%</a>
+          <a href="#" class="tag-pill" style="font-size:11px">Sim tứ quý</a>
+          <a href="#" class="tag-pill" style="font-size:11px">Năm sinh</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<footer class="site-footer" style="margin-top:24px">
+  <div class="page-wrap">
+    <div class="footer-bottom" style="padding:16px 0">
+      <div>© 2026 <strong style="color:var(--gold)">SimVip.com</strong> – Tin Tức Sim Số Đẹp</div>
+      <div>Hotline: <a href="tel:0911000888" style="color:var(--gold)">0911.000.888</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/data.js"></script>
+<script>
+  const ICON_MAP = { '💼':'#1e3a5f','🎉':'#7b0000','👑':'#5b4100','🌟':'#4a0080','💳':'#003a70','📱':'#005500','📞':'#2a0040','🔮':'#1a0040' };
+  const VIEWS    = [1248, 2847, 3561, 1923, 985, 4210, 765, 2134];
+
+  function init() {
+    const id      = parseInt(new URLSearchParams(location.search).get('id')) || 1;
+    const article = NEWS.find(n => n.id === id);
+    if (!article) { window.location.href = 'tintuc.html'; return; }
+
+    /* SEO */
+    document.getElementById('page-title').textContent = article.title + ' | SimVip.com';
+    document.getElementById('page-desc').content      = article.excerpt;
+
+    /* Breadcrumb */
+    document.getElementById('bc-title').textContent = article.title.length > 50 ? article.title.slice(0,50)+'...' : article.title;
+
+    /* Hero */
+    const bg = ICON_MAP[article.icon] || '#1a1a2e';
+    document.getElementById('article-hero').style.background = `linear-gradient(135deg,${bg},#2a1060)`;
+    document.getElementById('article-hero').textContent = article.icon;
+
+    /* Header */
+    document.getElementById('article-cat').textContent   = article.category;
+    document.getElementById('article-title').textContent = article.title;
+    document.getElementById('article-date').textContent  = '📅 ' + article.date;
+    document.getElementById('article-readtime').textContent = '⏱️ ' + article.readTime + ' đọc';
+    document.getElementById('view-count').textContent    = (VIEWS[id-1] || 1000).toLocaleString('vi');
+
+    /* Content */
+    document.getElementById('article-content').innerHTML = article.content || '<p>Nội dung đang được cập nhật...</p>';
+
+    /* Related */
+    const related = NEWS.filter(n => n.id !== id && (n.category === article.category || Math.random() > 0.5)).slice(0, 4);
+    document.getElementById('related-list').innerHTML = related.map(n => {
+      const rbg = ICON_MAP[n.icon] || '#1a1a2e';
+      return `<div class="related-item" onclick="window.location='chitiettin.html?id=${n.id}'">
+        <div class="related-item-thumb" style="background:linear-gradient(135deg,${rbg},#2a1060)">${n.icon}</div>
+        <div class="related-item-info">
+          <div class="related-item-title">${n.title}</div>
+          <div class="related-item-date">${n.date} · ${n.readTime}</div>
+        </div>
+      </div>`;
+    }).join('');
+
+    /* Sidebar news */
+    document.getElementById('sidebar-news').innerHTML = NEWS.filter(n=>n.id!==id).slice(0,5).map(n=>`
+      <div class="news-item" onclick="window.location='chitiettin.html?id=${n.id}'" style="cursor:pointer">
+        <div class="news-dot"></div>
+        <div class="news-content">
+          <div class="news-title">${n.title}</div>
+          <div class="news-date">${n.date} · ${n.readTime}</div>
+        </div>
+      </div>`).join('');
+
+    /* Sidebar sims */
+    if(typeof SIM_DATA !== 'undefined') {
+      const flash = SIM_DATA.filter(s=>s.isFlashSale).slice(0,4);
+      document.getElementById('sidebar-sims').innerHTML = flash.map(s=>{
+        const net = NETWORKS[s.net]||{};
+        return `<div style="display:flex;align-items:center;justify-content:space-between;padding:8px 10px;background:#fafafa;border-radius:8px;border:1px solid var(--border);cursor:pointer" onclick="window.location='sim.html?id=${s.id}'" onmouseover="this.style.borderColor='var(--gold)'" onmouseout="this.style.borderColor='var(--border)'">
+          <div>
+            <div style="font-family:monospace;font-size:13px;font-weight:900;color:var(--blue)">${s.num}</div>
+            <div style="font-size:11px;color:${net.color};font-weight:700">${net.name}</div>
+          </div>
+          <div style="text-align:right">
+            <div style="font-size:13px;font-weight:800;color:var(--red)">${(s.price/1000000).toFixed(s.price>=1000000000?0:1)}tr₫</div>
+            <span class="badge badge-hot" style="font-size:9px">HOT</span>
+          </div>
+        </div>`;
+      }).join('');
+    }
+  }
+
+  function copyLink() {
+    navigator.clipboard.writeText(location.href).then(()=>{
+      const btn = document.getElementById('copy-btn');
+      btn.textContent = '✅ Đã sao chép!';
+      setTimeout(()=>btn.textContent='🔗 Sao chép link', 2000);
+    }).catch(()=>alert('Link: '+location.href));
+  }
+
+  init();
+</script>
+</body>
+</html>

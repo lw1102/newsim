@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title id="page-title">Chi tiết sim số đẹp | SimVip.com</title>
+  <meta name="description" id="page-desc" content="Mua sim số đẹp chính hãng tại SimVip.com. Giao hàng toàn quốc, cam kết đúng số.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/phongthuy.css">
+</head>
+<body>
+
+<!-- TICKER -->
+<div class="ticker-bar">
+  <div class="page-wrap" style="overflow:hidden">
+    <div class="ticker-inner">
+      <span>🔥 FLASH SALE hôm nay – Giảm đến 30%</span>
+      <span>✅ Giao sim nhanh trong ngày – Toàn quốc</span>
+      <span>🎁 Mua sim tặng ngay ốp lưng cao cấp</span>
+      <span>💳 Trả góp 0% lãi suất qua thẻ tín dụng</span>
+      <span>🔥 FLASH SALE hôm nay – Giảm đến 30%</span>
+      <span>✅ Giao sim nhanh trong ngày – Toàn quốc</span>
+      <span>🎁 Mua sim tặng ngay ốp lưng cao cấp</span>
+      <span>💳 Trả góp 0% lãi suất qua thẻ tín dụng</span>
+    </div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="page-wrap">
+    <div class="header-top">
+      <a class="logo" href="index.html">
+        <div class="logo-badge">S</div>
+        <div class="logo-text">
+          <strong>SimVip.com</strong>
+          <small>Kho Sim Số Đẹp #1 Việt Nam</small>
+        </div>
+      </a>
+      <div class="search-bar">
+        <input type="text" placeholder="Nhập số sim cần tìm...">
+        <button onclick="window.location='index.html'">🔍</button>
+      </div>
+      <div class="header-actions">
+        <a href="#" class="btn-header">👤 Tài khoản</a>
+        <a href="#" class="btn-header primary">💳 Thanh toán</a>
+      </div>
+    </div>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">TRANG CHỦ</a></li>
+        <li><a href="#">THU MUA SIM</a></li>
+        <li><a href="#" class="nav-special">CẦM CỐ SIM</a></li>
+        <li><a href="#">SIM TRẢ GÓP 0%</a></li>
+        <li><a href="#">ĐỊNH GIÁ SIM</a></li>
+        <li><a href="simphongthuy.html">SIM PHONG THỦY</a></li>
+        <li><a href="tracuuphongthuy.html">XEM ĐẠI CÁT</a></li>
+        <li><a href="tintuc.html">TIN TỨC</a></li>
+        <li><a href="#">LIÊN HỆ</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- MAIN -->
+<div class="page-wrap sim-detail-page-wrap">
+  <!-- Breadcrumb -->
+  <div class="breadcrumb">
+    <a href="index.html">Trang chủ</a>
+    <span class="sep">›</span>
+    <a href="index.html">Kho Sim</a>
+    <span class="sep">›</span>
+    <span class="current" id="bc-num">Chi tiết sim</span>
+  </div>
+
+  <!-- Hero -->
+  <div class="sim-detail-hero" id="sim-hero">
+    <div style="flex:1;min-width:0">
+      <div style="font-size:12px;color:rgba(255,255,255,.5);font-weight:600;text-transform:uppercase;letter-spacing:.5px;margin-bottom:8px">Đặt mua sim số đẹp</div>
+      <div class="sim-hero-number" id="hero-num">0975.322222</div>
+      <div class="sim-hero-type" id="hero-type"></div>
+      <div style="display:flex;align-items:center;gap:12px;margin-top:10px;flex-wrap:wrap">
+        <div>
+          <div class="sim-hero-price" id="hero-price">299,000,000₫</div>
+          <div class="sim-hero-orig" id="hero-orig"></div>
+        </div>
+        <div id="hero-save"></div>
+      </div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:10px;flex-shrink:0">
+      <div id="hero-net"></div>
+      <div id="hero-badges" style="display:flex;gap:6px;flex-wrap:wrap"></div>
+      <div id="hero-pts" style="display:flex;align-items:center;gap:8px;color:rgba(255,255,255,.7);font-size:13px"></div>
+    </div>
+  </div>
+
+  <!-- Detail grid -->
+  <div class="sim-detail-grid">
+    <!-- Left: info + phong thuy preview -->
+    <div>
+
+      <!-- Sim info card -->
+      <div class="sb-r-card" style="margin-bottom:14px">
+        <div class="sb-r-title" style="font-size:14px">📋 Thông Tin Chi Tiết</div>
+        <div style="padding:16px">
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px" id="sim-info-grid">
+            <!-- populated by JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Feng shui quick check -->
+      <div class="sb-r-card" style="margin-bottom:14px">
+        <div class="sb-r-title" style="font-size:14px">🔮 Kiểm Tra Phong Thủy Nhanh</div>
+        <div style="padding:16px">
+          <p style="font-size:13px;color:var(--muted);margin-bottom:12px">Nhập ngày sinh để xem sim này có hợp với bạn không:</p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end">
+            <div style="flex:1;min-width:130px">
+              <label style="font-size:12px;color:var(--muted);font-weight:600;display:block;margin-bottom:4px">Ngày sinh</label>
+              <input type="date" id="pt-quick-dob" style="width:100%;padding:9px 12px;border:1.5px solid var(--border);border-radius:8px;font-family:inherit;font-size:13px;outline:none" max="2010-12-31">
+            </div>
+            <div style="flex:1;min-width:100px">
+              <label style="font-size:12px;color:var(--muted);font-weight:600;display:block;margin-bottom:4px">Giới tính</label>
+              <select id="pt-quick-gender" style="width:100%;padding:9px 12px;border:1.5px solid var(--border);border-radius:8px;font-family:inherit;font-size:13px;outline:none">
+                <option value="nam">Nam</option>
+                <option value="nu">Nữ</option>
+              </select>
+            </div>
+            <button onclick="quickPtCheck()" style="padding:9px 18px;background:linear-gradient(135deg,var(--navy),#2a1060);color:var(--gold);border-radius:8px;font-weight:700;font-size:13px;white-space:nowrap;transition:var(--transition)">✨ Kiểm tra</button>
+          </div>
+          <div id="pt-quick-result" style="margin-top:12px;display:none"></div>
+          <div id="pt-full-link-wrap" style="margin-top:10px;display:none">
+            <a id="pt-full-link" href="#" style="font-size:13px;color:var(--blue);font-weight:600">🔍 Xem phân tích chi tiết 5 tiêu chí →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Procedure -->
+      <div class="sb-r-card" style="margin-bottom:14px">
+        <div class="sb-r-title" style="font-size:14px">📋 Thủ Tục Đăng Ký Sim</div>
+        <div style="padding:14px 16px;font-size:13px;line-height:1.8;color:var(--muted)">
+          <p>1. <strong style="color:var(--text)">Căn cước công dân</strong> (còn thời hạn) hoặc <strong style="color:var(--text)">Hộ chiếu</strong> (còn thời hạn) của chủ thuê bao.</p>
+          <p>2. <strong style="color:var(--text)">Ảnh chân dung</strong> của chủ thuê bao tại thời điểm giao dịch.</p>
+          <p>3. <strong style="color:var(--text)">Thanh toán</strong>: Tiền mặt hoặc chuyển khoản.</p>
+        </div>
+      </div>
+
+      <!-- Similar sims -->
+      <div class="sim-similar-section">
+        <h2>🔍 Tham Khảo Sim Gần Giống</h2>
+        <div class="sim-table-wrap">
+          <table class="sim-table">
+            <thead>
+              <tr>
+                <th>STT</th>
+                <th>Số sim</th>
+                <th>Giá bán</th>
+                <th>Điểm</th>
+                <th>Mạng</th>
+                <th>Mua Sim</th>
+              </tr>
+            </thead>
+            <tbody id="similar-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: order form -->
+    <div>
+      <div class="sb-r-card" style="position:sticky;top:80px">
+        <div class="sb-r-title" style="font-size:14px;justify-content:center">🛒 ĐẶT MUA NGAY</div>
+        <div style="padding:18px">
+
+          <div style="display:flex;align-items:center;gap:10px;padding:12px;background:#fff8f0;border-radius:10px;margin-bottom:16px;border:1px solid #ffe0c0">
+            <div style="font-size:13px;color:var(--orange)">⚡</div>
+            <div style="font-size:12.5px;color:#b34000;font-weight:600">Giao hàng miễn phí – Nhận trong ngày hôm nay!</div>
+          </div>
+
+          <div class="radio-group" style="margin-bottom:12px">
+            <label class="radio-label"><input type="radio" name="gender2" value="anh" checked> Anh</label>
+            <label class="radio-label"><input type="radio" name="gender2" value="chi"> Chị</label>
+          </div>
+
+          <div style="display:flex;flex-direction:column;gap:10px">
+            <input type="text" placeholder="Họ và Tên *" style="padding:10px 13px;border:1.5px solid var(--border);border-radius:8px;font-family:inherit;font-size:13px;outline:none">
+            <input type="tel"  placeholder="Số điện thoại liên lạc *" style="padding:10px 13px;border:1.5px solid var(--border);border-radius:8px;font-family:inherit;font-size:13px;outline:none">
+          </div>
+
+          <div style="margin:14px 0 8px;font-size:13px;font-weight:700;color:var(--navy)">📦 Địa chỉ nhận hàng</div>
+          <div class="radio-group" style="margin-bottom:10px">
+            <label class="radio-label"><input type="radio" name="ship2" value="giao" checked> Giao tận nơi</label>
+            <label class="radio-label"><input type="radio" name="ship2" value="nhan"> Nhận tại CH</label>
+          </div>
+          <select style="width:100%;padding:10px 13px;border:1.5px solid var(--border);border-radius:8px;font-family:inherit;font-size:13px;outline:none;margin-bottom:8px;appearance:none">
+            <option value="">-- Chọn tỉnh/thành phố --</option>
+            <option>Hà Nội</option><option>TP. Hồ Chí Minh</option><option>Đà Nẵng</option>
+            <option>Cần Thơ</option><option>Hải Phòng</option><option>Tỉnh/thành khác</option>
+          </select>
+          <input type="text" placeholder="Số nhà, tên đường *" style="width:100%;padding:10px 13px;border:1.5px solid var(--border);border-radius:8px;font-family:inherit;font-size:13px;outline:none;margin-bottom:10px">
+
+          <div style="margin:0 0 8px;font-size:13px;font-weight:700;color:var(--navy)">💳 Thanh toán</div>
+          <div class="radio-group" style="margin-bottom:12px">
+            <label class="radio-label"><input type="radio" name="pay2" value="cash" checked> Tiền mặt</label>
+            <label class="radio-label"><input type="radio" name="pay2" value="ck"> Chuyển khoản</label>
+          </div>
+
+          <div style="margin:0 0 8px;font-size:13px;font-weight:700;color:var(--navy)">📱 Loại sim nhận</div>
+          <div style="display:flex;gap:8px;margin-bottom:14px">
+            <button class="sim-type-btn active" onclick="this.parentNode.querySelectorAll('.sim-type-btn').forEach(b=>b.classList.remove('active'));this.classList.add('active')">Phôi sim thường</button>
+            <button class="sim-type-btn" onclick="this.parentNode.querySelectorAll('.sim-type-btn').forEach(b=>b.classList.remove('active'));this.classList.add('active')">Mã QR eSim</button>
+          </div>
+
+          <!-- Coupon -->
+          <div style="display:flex;gap:8px;margin-bottom:14px">
+            <input type="text" placeholder="🎟️ Mã giảm giá" style="flex:1;padding:9px 12px;border:1.5px solid var(--border);border-radius:8px;font-family:inherit;font-size:13px;outline:none">
+            <button style="padding:9px 14px;background:var(--blue);color:#fff;border-radius:8px;font-weight:700;font-size:13px">Áp dụng</button>
+          </div>
+
+          <!-- Total -->
+          <div style="display:flex;justify-content:space-between;align-items:center;padding:12px 14px;background:linear-gradient(90deg,rgba(230,0,0,.05),rgba(255,98,0,.05));border-radius:10px;border:1px solid rgba(230,0,0,.1);margin-bottom:14px">
+            <span style="font-weight:700">💰 Tổng tiền:</span>
+            <span style="font-size:20px;font-weight:900;color:var(--red)" id="order-total">--</span>
+          </div>
+
+          <button class="btn-order-now" onclick="alert('Đặt mua thành công! Chúng tôi sẽ liên hệ xác nhận trong 30 phút.')">🛒 MUA NGAY – Giao hàng miễn phí</button>
+          <div style="text-align:center;margin-top:10px;font-size:13px;color:var(--muted)">
+            Hoặc gọi <strong style="color:var(--orange)">📞 0911.000.888</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="page-wrap">
+    <div class="footer-bottom" style="padding:20px 0">
+      <div>© 2026 <strong style="color:var(--gold)">SimVip.com</strong> – Kho Sim Số Đẹp Giá Rẻ Nhất Việt Nam!</div>
+      <div>Hotline: <a href="tel:0911000888" style="color:var(--gold)">0911.000.888</a></div>
+    </div>
+  </div>
+</footer>
+
+<!-- DETAIL MODAL (reused for similar sims) -->
+<div id="modal-overlay" class="modal-overlay" onclick="closeDetail()"></div>
+<div id="detail-modal" class="detail-modal">
+  <div class="detail-overlay" onclick="closeDetail()"></div>
+  <div class="detail-box">
+    <div class="detail-header">
+      <div>
+        <div style="font-size:12px;color:rgba(255,255,255,.55);margin-bottom:4px;font-weight:600;text-transform:uppercase;letter-spacing:.5px">Đặt mua sim số đẹp</div>
+        <div class="detail-sim-num" id="d-num">--</div>
+        <div class="detail-sim-price" id="d-price">--</div>
+        <div style="margin-top:8px" id="d-save"></div>
+      </div>
+      <button class="btn-close-detail" onclick="closeDetail()">✕</button>
+    </div>
+    <div class="detail-body">
+      <div class="detail-meta">
+        <div class="detail-meta-item"><label>Nhà mạng</label><span id="d-net"></span></div>
+        <div class="detail-meta-item"><label>Kiểu số đẹp</label><span id="d-type"></span></div>
+      </div>
+      <div class="total-bar">
+        <span class="total-label">💰 Tổng tiền:</span>
+        <span class="total-price" id="d-total">--</span>
+      </div>
+      <button class="btn-order-now" onclick="alert('Đặt mua thành công! Chúng tôi sẽ liên hệ xác nhận.')">🛒 MUA NGAY</button>
+    </div>
+    <div class="similar-section">
+      <div class="similar-title">🔍 Sim gần giống</div>
+      <div class="similar-list" id="similar-list"></div>
+    </div>
+  </div>
+</div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/phongthuy.js"></script>
+<script>
+  /* ===== HELPERS ===== */
+  function fmtPrice(n) {
+    if (n >= 1000000) return (n/1000000).toLocaleString('vi',{maximumFractionDigits:2})+'tr';
+    return (n/1000).toLocaleString('vi')+'k';
+  }
+  function fmtFull(n) { return n.toLocaleString('vi')+'₫'; }
+  function savePct(o,p) { return Math.round((o-p)/o*100); }
+
+  /* ===== LOAD SIM ===== */
+  function init() {
+    const id = parseInt(new URLSearchParams(location.search).get('id'));
+    const s  = SIM_DATA.find(x => x.id === id);
+    if (!s) { location.href = 'index.html'; return; }
+
+    const net  = NETWORKS[s.net]  || {};
+    const type = SIM_TYPES[s.type] || {};
+    const pct  = savePct(s.origPrice, s.price);
+
+    // SEO
+    document.getElementById('page-title').textContent  = `${s.num} – Sim ${type.label||''} ${net.name||''} | SimVip.com`;
+    document.getElementById('page-desc').content       = `Mua sim ${s.num} loại ${type.label||''} mạng ${net.name||''}. Giá ${fmtFull(s.price)}. Giao hàng toàn quốc.`;
+
+    // Breadcrumb
+    document.getElementById('bc-num').textContent = s.num;
+
+    // Hero
+    const numEl = document.getElementById('hero-num');
+    numEl.textContent = s.num;
+    numEl.className   = 'sim-hero-number ' + s.type;
+    document.getElementById('hero-type').innerHTML  = `<span class="tag-pill" style="background:${type.color}22;color:${type.color};border:1px solid ${type.color}44">${type.label||''}</span>`;
+    document.getElementById('hero-price').textContent = fmtFull(s.price);
+    document.getElementById('hero-orig').textContent  = fmtFull(s.origPrice);
+    document.getElementById('hero-save').innerHTML    = `<span class="sim-hero-save">🎁 Tiết kiệm ${pct}% — ${fmtFull(s.origPrice - s.price)}</span>`;
+    document.getElementById('hero-net').innerHTML     = `<span class="net-badge" style="background:${net.bg};color:${net.color};border:1px solid ${net.color}44">${net.name||s.net}</span>`;
+
+    const badgeHtml = [
+      s.badge==='HOT'  ? '<span class="badge badge-hot">🔥 HOT</span>'  : '',
+      s.badge==='SALE' ? '<span class="badge badge-sale">🏷️ SALE</span>': '',
+      s.badge==='VIP'  ? '<span class="badge badge-vip">⭐ VIP</span>'  : '',
+      s.isNew          ? '<span class="badge badge-new">✨ MỚI</span>'  : '',
+    ].join('');
+    document.getElementById('hero-badges').innerHTML = badgeHtml;
+    document.getElementById('hero-pts').innerHTML    = `⭐ ${s.pts} điểm đẹp`;
+
+    // Order total
+    document.getElementById('order-total').textContent = fmtFull(s.price);
+
+    // Info grid
+    const infoItems = [
+      ['Số sim', `<strong style="font-size:15px;color:var(--blue)">${s.num}</strong>`],
+      ['Nhà mạng', `<span class="net-badge" style="background:${net.bg};color:${net.color};border:1px solid ${net.color}33;padding:3px 8px">${net.name}</span>`],
+      ['Kiểu số đẹp', `<span class="tag-pill">${type.label||'Sim đẹp'}</span>`],
+      ['Giá bán', `<strong style="color:var(--red)">${fmtFull(s.price)}</strong>`],
+      ['Giá gốc', `<span style="text-decoration:line-through;color:var(--muted)">${fmtFull(s.origPrice)}</span>`],
+      ['Tiết kiệm', `<span class="price-save">🎁 ${pct}% — ${fmtFull(s.origPrice - s.price)}</span>`],
+      ['Điểm đẹp', `<span class="pts-ring ${s.pts>=50?'high':s.pts>=35?'medium':'low'}" style="width:32px;height:32px;font-size:12px">${s.pts}</span>`],
+      ['Trạng thái', '<span style="color:var(--green);font-weight:700">✅ Còn hàng</span>'],
+    ];
+    document.getElementById('sim-info-grid').innerHTML = infoItems.map(([l,v])=>
+      `<div style="padding:10px 12px;background:#f8f9fa;border-radius:8px">
+        <div style="font-size:11px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.3px;margin-bottom:4px">${l}</div>
+        <div>${v}</div>
+      </div>`
+    ).join('');
+
+    // Similar
+    renderSimilar(s);
+  }
+
+  function renderSimilar(s) {
+    const similar = SIM_DATA
+      .filter(x => x.id !== s.id && (x.net === s.net || x.type === s.type))
+      .sort((a,b) => b.pts - a.pts)
+      .slice(0, 10);
+    const tbody = document.getElementById('similar-tbody');
+    tbody.innerHTML = similar.map((x, i) => {
+      const xnet  = NETWORKS[x.net]  || {};
+      const xtype = SIM_TYPES[x.type]|| {};
+      const xpct  = savePct(x.origPrice, x.price);
+      return `<tr onclick="window.location='sim.html?id=${x.id}'" style="cursor:pointer">
+        <td style="padding-left:16px;color:var(--muted)">${i+1}</td>
+        <td>
+          <div class="sim-num ${x.type}">${x.num}</div>
+          <div style="margin-top:3px"><span class="sim-type-tag" style="background:${xtype.color}22;color:${xtype.color};border:1px solid ${xtype.color}44;font-size:10px;padding:1px 6px;border-radius:8px">${xtype.label||''}</span></div>
+        </td>
+        <td class="price-cell">
+          <div class="price-main">${fmtPrice(x.price)}<span class="currency">₫</span></div>
+          <div class="price-orig">${fmtPrice(x.origPrice)}₫</div>
+          <span class="price-save">🎁 -${xpct}%</span>
+        </td>
+        <td class="pts-cell">
+          <div class="pts-ring ${x.pts>=50?'high':x.pts>=35?'medium':'low'}">${x.pts}</div>
+        </td>
+        <td><span class="net-badge" style="background:${xnet.bg};color:${xnet.color};border:1px solid ${xnet.color}33">${xnet.name}</span></td>
+        <td><button class="btn-buy" onclick="openDetail(${x.id},event)">🛒 Mua ngay</button></td>
+      </tr>`;
+    }).join('');
+  }
+
+  /* ===== QUICK PT CHECK ===== */
+  function quickPtCheck() {
+    const dob    = document.getElementById('pt-quick-dob').value;
+    const gender = document.getElementById('pt-quick-gender').value;
+    if (!dob) { alert('Vui lòng nhập ngày sinh'); return; }
+    const [y,m,d] = dob.split('-').map(Number);
+    const id = parseInt(new URLSearchParams(location.search).get('id'));
+    const s  = SIM_DATA.find(x => x.id === id);
+    if (!s || !window.PT) return;
+
+    const result  = PT.scoreSim(s.num, { year:y, month:m, day:d, gender });
+    const el      = PT.EL_CLR[result.birth.element] || {};
+    const resEl   = document.getElementById('pt-quick-result');
+    const pct     = Math.round(result.total);
+    const barColor = result.total >= 75 ? '#22c55e' : result.total >= 50 ? '#f59e0b' : '#ef4444';
+
+    resEl.innerHTML = `
+      <div style="background:#f8f9fa;border-radius:10px;padding:14px;border:1px solid var(--border)">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
+          <div>
+            <div style="font-size:12px;color:var(--muted);font-weight:600">Điểm phong thủy</div>
+            <div style="font-size:22px;font-weight:900;color:${barColor}">${result.total}<span style="font-size:13px;font-weight:600;color:var(--muted)">/100</span></div>
+          </div>
+          <div style="font-size:16px;font-weight:800;color:${barColor}">${result.verdict}</div>
+        </div>
+        <div style="height:8px;background:#e5e7eb;border-radius:4px;overflow:hidden">
+          <div style="height:100%;width:${pct}%;background:linear-gradient(90deg,${barColor},${barColor}cc);border-radius:4px;transition:width .6s ease"></div>
+        </div>
+        <div style="font-size:12px;color:var(--muted);margin-top:8px">${result.verdictDesc}</div>
+      </div>`;
+    resEl.style.display = 'block';
+
+    const linkWrap = document.getElementById('pt-full-link-wrap');
+    linkWrap.style.display = 'block';
+    document.getElementById('pt-full-link').href =
+      `tracuuphongthuy.html?sim=${encodeURIComponent(s.num)}&dob=${dob}&gender=${gender}`;
+  }
+
+  /* ===== DETAIL MODAL (for similar sims) ===== */
+  function openDetail(id, e) {
+    if (e) e.stopPropagation();
+    const s = SIM_DATA.find(x => x.id === id);
+    if (!s) return;
+    const net  = NETWORKS[s.net]  || {};
+    const type = SIM_TYPES[s.type]|| {};
+    document.getElementById('d-num').textContent = s.num;
+    document.getElementById('d-price').innerHTML = `${fmtFull(s.price)} <small style="font-size:13px;font-weight:600;color:rgba(255,255,255,.5);text-decoration:line-through;margin-left:10px">${fmtFull(s.origPrice)}</small>`;
+    document.getElementById('d-net').innerHTML   = `<span class="net-badge" style="background:${net.bg};color:${net.color};border:1px solid ${net.color}44">${net.name}</span>`;
+    document.getElementById('d-type').innerHTML  = `<span class="tag-pill">${type.label||''}</span>`;
+    document.getElementById('d-save').innerHTML  = `<span class="price-save">🎁 Tiết kiệm ${savePct(s.origPrice,s.price)}%</span>`;
+    document.getElementById('d-total').textContent = fmtFull(s.price);
+
+    const sim2 = SIM_DATA.filter(x=>x.id!==id&&(x.net===s.net||x.type===s.type)).sort(()=>Math.random()-.5).slice(0,4);
+    document.getElementById('similar-list').innerHTML = sim2.map(x=>{
+      const xn = NETWORKS[x.net]||{};
+      return `<div class="similar-item" onclick="openDetail(${x.id})">
+        <div><div class="similar-num">${x.num}</div><div class="similar-net">${xn.name}</div></div>
+        <div class="similar-price">${fmtFull(x.price)}</div>
+      </div>`;
+    }).join('');
+
+    document.getElementById('detail-modal').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeDetail() {
+    document.getElementById('detail-modal').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  init();
+</script>
+</body>
+</html>

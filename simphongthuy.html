@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sim Phong Thủy – Tìm Sim Hợp Tuổi Hợp Mệnh | SimVip.com</title>
+  <meta name="description" content="Tìm sim số đẹp hợp phong thủy theo ngày tháng năm sinh. Hệ thống phân tích ngũ hành, âm dương, bát quái cho từng sim.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/phongthuy.css">
+</head>
+<body>
+
+<!-- TICKER -->
+<div class="ticker-bar">
+  <div class="page-wrap" style="overflow:hidden">
+    <div class="ticker-inner">
+      <span>🔮 Tra cứu sim phong thủy miễn phí – Chính xác theo ngũ hành</span>
+      <span>✅ Giao sim nhanh trong ngày – Toàn quốc</span>
+      <span>💳 Trả góp 0% – Thủ tục đơn giản</span>
+      <span>🔮 Tra cứu sim phong thủy miễn phí – Chính xác theo ngũ hành</span>
+      <span>✅ Giao sim nhanh trong ngày – Toàn quốc</span>
+      <span>💳 Trả góp 0% – Thủ tục đơn giản</span>
+    </div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="page-wrap">
+    <div class="header-top">
+      <a class="logo" href="index.html">
+        <div class="logo-badge">S</div>
+        <div class="logo-text">
+          <strong>SimVip.com</strong>
+          <small>Kho Sim Số Đẹp #1 Việt Nam</small>
+        </div>
+      </a>
+      <div class="search-bar">
+        <input id="search-input" type="text" placeholder="Nhập số sim cần tìm...">
+        <button onclick="window.location='index.html?q='+document.getElementById('search-input').value">🔍</button>
+      </div>
+      <div class="header-actions">
+        <a href="#" class="btn-header">👤 Tài khoản</a>
+        <a href="#" class="btn-header primary">💳 Thanh toán</a>
+      </div>
+    </div>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">TRANG CHỦ</a></li>
+        <li><a href="#">THU MUA SIM</a></li>
+        <li><a href="#" class="nav-special">CẦM CỐ SIM</a></li>
+        <li><a href="#">SIM TRẢ GÓP 0%</a></li>
+        <li><a href="#">ĐỊNH GIÁ SIM</a></li>
+        <li><a href="simphongthuy.html" class="active">SIM PHONG THỦY</a></li>
+        <li><a href="tracuuphongthuy.html">XEM ĐẠI CÁT</a></li>
+        <li><a href="tintuc.html">TIN TỨC</a></li>
+        <li><a href="#">LIÊN HỆ</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- MAIN -->
+<div class="page-wrap">
+  <div class="breadcrumb">
+    <a href="index.html">Trang chủ</a><span class="sep">›</span>
+    <span class="current">Sim Phong Thủy</span>
+  </div>
+
+  <!-- Input card -->
+  <div class="pt-input-card">
+    <h1>🔮 Tìm Sim Số Đẹp Hợp Phong Thủy</h1>
+    <div class="subtitle">Nhập thông tin ngày sinh để hệ thống tìm những sim phù hợp nhất với bạn theo ngũ hành, âm dương và bát quái</div>
+    <div class="pt-input-grid">
+      <div class="pt-field">
+        <label>📅 Ngày tháng năm sinh</label>
+        <input type="date" id="pt-dob" max="2010-12-31" value="1990-01-15">
+      </div>
+      <div class="pt-field">
+        <label>🕐 Giờ sinh (tùy chọn)</label>
+        <select id="pt-hour">
+          <option value="">-- Không rõ --</option>
+          <option value="ty">🐭 Tý (23:00 – 01:00)</option>
+          <option value="suu">🐮 Sửu (01:00 – 03:00)</option>
+          <option value="dan">🐯 Dần (03:00 – 05:00)</option>
+          <option value="mao">🐰 Mão (05:00 – 07:00)</option>
+          <option value="thin">🐲 Thìn (07:00 – 09:00)</option>
+          <option value="ti">🐍 Tỵ (09:00 – 11:00)</option>
+          <option value="ngo">🐴 Ngọ (11:00 – 13:00)</option>
+          <option value="mui">🐑 Mùi (13:00 – 15:00)</option>
+          <option value="than">🐵 Thân (15:00 – 17:00)</option>
+          <option value="dau">🐓 Dậu (17:00 – 19:00)</option>
+          <option value="tuat">🐶 Tuất (19:00 – 21:00)</option>
+          <option value="hoi">🐷 Hợi (21:00 – 23:00)</option>
+        </select>
+      </div>
+      <div class="pt-field">
+        <label>👤 Giới tính</label>
+        <div class="radio-group" style="padding-top:8px">
+          <label class="radio-label"><input type="radio" name="pt-gender" value="nam" checked> Nam</label>
+          <label class="radio-label"><input type="radio" name="pt-gender" value="nu"> Nữ</label>
+        </div>
+      </div>
+      <div class="pt-field">
+        <label>📶 Nhà mạng</label>
+        <select id="pt-net">
+          <option value="">Tất cả mạng</option>
+          <option value="viettel">Viettel</option>
+          <option value="mobifone">Mobifone</option>
+          <option value="vinaphone">Vinaphone</option>
+          <option value="vietnamobile">Vietnamobile</option>
+          <option value="gmobile">Gmobile</option>
+        </select>
+      </div>
+      <button class="btn-pt-find" onclick="findSims()">✨ Tìm Sim Phong Thủy</button>
+    </div>
+  </div>
+
+  <div class="pt-page-grid">
+    <!-- RESULTS -->
+    <div>
+      <!-- Zodiac result (hidden until search) -->
+      <div id="zodiac-result" style="display:none"></div>
+
+      <!-- Filter bar -->
+      <div id="pt-filter-area" style="display:none">
+        <div class="pt-filter-bar">
+          <span style="font-size:13px;font-weight:700;color:var(--muted)">Sắp xếp:</span>
+          <select id="sort-pt" onchange="rerenderResults()" style="padding:7px 28px 7px 12px;border:1.5px solid var(--border);border-radius:8px;font-family:inherit;font-size:13px;outline:none;appearance:none;background:white url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2212%22 height=%228%22 viewBox=%220 0 12 8%22%3E%3Cpath d=%22M1 1l5 5 5-5%22 stroke=%22%236c757d%22 stroke-width=%221.5%22 fill=%22none%22 stroke-linecap=%22round%22/%3E%3C/svg%3E') no-repeat right 10px center">
+            <option value="pt_desc">Điểm phong thủy cao nhất</option>
+            <option value="price_asc">Giá thấp nhất</option>
+            <option value="price_desc">Giá cao nhất</option>
+          </select>
+          <select id="price-pt" onchange="rerenderResults()" style="padding:7px 28px 7px 12px;border:1.5px solid var(--border);border-radius:8px;font-family:inherit;font-size:13px;outline:none;appearance:none;background:white url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2212%22 height=%228%22 viewBox=%220 0 12 8%22%3E%3Cpath d=%22M1 1l5 5 5-5%22 stroke=%22%236c757d%22 stroke-width=%221.5%22 fill=%22none%22 stroke-linecap=%22round%22/%3E%3C/svg%3E') no-repeat right 10px center">
+            <option value="">Khoảng giá</option>
+            <option value="0-1000000">Dưới 1 triệu</option>
+            <option value="1000000-5000000">1 – 5 triệu</option>
+            <option value="5000000-50000000">5 – 50 triệu</option>
+            <option value="50000000-999999999">Trên 50 triệu</option>
+          </select>
+          <div id="result-count-pt" style="margin-left:auto;font-size:12.5px;color:var(--muted)"></div>
+        </div>
+      </div>
+
+      <!-- Placeholder -->
+      <div id="pt-placeholder" class="pt-placeholder" style="background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow)">
+        <div class="ph-icon">🔮</div>
+        <h3>Tìm Sim Hợp Phong Thủy Ngay</h3>
+        <p>Nhập ngày tháng năm sinh và nhấn "Tìm Sim Phong Thủy"<br>để xem danh sách sim phù hợp nhất với bạn.</p>
+      </div>
+
+      <!-- Results grid -->
+      <div id="pt-results" class="pt-sims-grid" style="display:none"></div>
+
+      <!-- Pagination -->
+      <div id="pt-pagination" class="pagination" style="margin-top:8px"></div>
+    </div>
+
+    <!-- RIGHT SIDEBAR -->
+    <aside>
+
+      <!-- Sim hợp mệnh -->
+      <div class="pt-sidebar-card">
+        <div class="pt-sidebar-title">🌟 Sim Hợp Mệnh (Ngũ Hành)</div>
+        <div class="pt-element-grid">
+          <button class="pt-el-btn kim" onclick="filterByElement('kim')" id="el-kim">
+            <span class="el-icon">⚱️</span>Kim
+          </button>
+          <button class="pt-el-btn moc" onclick="filterByElement('moc')" id="el-moc">
+            <span class="el-icon">🌿</span>Mộc
+          </button>
+          <button class="pt-el-btn thuy" onclick="filterByElement('thuy')" id="el-thuy">
+            <span class="el-icon">💧</span>Thủy
+          </button>
+          <button class="pt-el-btn hoa" onclick="filterByElement('hoa')" id="el-hoa">
+            <span class="el-icon">🔥</span>Hỏa
+          </button>
+          <button class="pt-el-btn tho" onclick="filterByElement('tho')" id="el-tho">
+            <span class="el-icon">🏔️</span>Thổ
+          </button>
+        </div>
+      </div>
+
+      <!-- Sim hợp tuổi -->
+      <div class="pt-sidebar-card">
+        <div class="pt-sidebar-title">🐉 Sim Hợp Tuổi (12 Con Giáp)</div>
+        <div class="pt-zodiac-grid" id="zodiac-grid"></div>
+      </div>
+
+      <!-- Sim hợp năm sinh -->
+      <div class="pt-sidebar-card">
+        <div class="pt-sidebar-title">📅 Sim Hợp Năm Sinh</div>
+        <div class="pt-year-grid" id="year-grid"></div>
+      </div>
+
+      <!-- Tra cứu nhanh -->
+      <div class="pt-sidebar-card">
+        <div class="pt-sidebar-title">🔍 Tra Cứu Sim Cụ Thể</div>
+        <div style="padding:12px">
+          <p style="font-size:12.5px;color:var(--muted);margin-bottom:10px">Kiểm tra xem 1 số sim có hợp với bạn không:</p>
+          <input type="text" id="tracuu-sim" placeholder="Nhập số sim..." style="width:100%;padding:9px 12px;border:1.5px solid var(--border);border-radius:8px;font-family:inherit;font-size:13px;outline:none;margin-bottom:8px">
+          <a id="tracuu-link" href="tracuuphongthuy.html" class="btn-pt-buy" style="display:block;text-align:center;padding:9px;border-radius:8px;font-size:13px;font-weight:700">🔮 Tra Cứu Ngay</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="site-footer" style="margin-top:24px">
+  <div class="page-wrap">
+    <div class="footer-bottom" style="padding:16px 0">
+      <div>© 2026 <strong style="color:var(--gold)">SimVip.com</strong> – Sim Phong Thủy Hợp Mệnh</div>
+      <div>Hotline: <a href="tel:0911000888" style="color:var(--gold)">0911.000.888</a></div>
+    </div>
+  </div>
+</footer>
+
+<!-- DETAIL MODAL -->
+<div id="modal-overlay" class="modal-overlay" onclick="closeDetail()"></div>
+<div id="detail-modal" class="detail-modal">
+  <div class="detail-overlay" onclick="closeDetail()"></div>
+  <div class="detail-box">
+    <div class="detail-header">
+      <div>
+        <div style="font-size:11px;color:rgba(255,255,255,.5);margin-bottom:4px;text-transform:uppercase;letter-spacing:.5px">Đặt mua sim số đẹp</div>
+        <div class="detail-sim-num" id="d-num">--</div>
+        <div class="detail-sim-price" id="d-price">--</div>
+        <div id="d-save" style="margin-top:6px"></div>
+      </div>
+      <button class="btn-close-detail" onclick="closeDetail()">✕</button>
+    </div>
+    <div class="detail-body">
+      <div class="detail-meta">
+        <div class="detail-meta-item"><label>Nhà mạng</label><span id="d-net"></span></div>
+        <div class="detail-meta-item"><label>Loại sim</label><span id="d-type"></span></div>
+      </div>
+      <div class="total-bar">
+        <span class="total-label">💰 Tổng tiền:</span>
+        <span class="total-price" id="d-total">--</span>
+      </div>
+      <button class="btn-order-now" onclick="alert('Đặt mua thành công!')">🛒 MUA NGAY</button>
+      <div style="text-align:center;margin-top:10px;font-size:13px;color:var(--muted)">Hoặc gọi <strong style="color:var(--orange)">📞 0911.000.888</strong></div>
+    </div>
+    <div class="similar-section">
+      <div class="similar-title">Sim gần giống</div>
+      <div class="similar-list" id="similar-list"></div>
+    </div>
+  </div>
+</div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/phongthuy.js"></script>
+<script>
+  /* ===== HELPERS ===== */
+  function fmtPrice(n) {
+    if(n>=1000000) return (n/1000000).toLocaleString('vi',{maximumFractionDigits:2})+'tr';
+    return (n/1000).toLocaleString('vi')+'k';
+  }
+  function fmtFull(n) { return n.toLocaleString('vi')+'₫'; }
+  function savePct(o,p) { return Math.round((o-p)/o*100); }
+
+  /* ===== STATE ===== */
+  let allResults = [];
+  let filterEl   = null;
+  let ptPage     = 1;
+  const PT_PER_PAGE = 12;
+
+  /* ===== RENDER YEAR & ZODIAC GRIDS ===== */
+  function renderSidebarGrids() {
+    // Zodiac grid
+    const zg = document.getElementById('zodiac-grid');
+    const zodiacs = PT.CHI_ORDER.map((c,i) => ({ name:c, slug:PT.CHI_SLUG[i], icon:PT.CHI_ICONS[i] }));
+    zg.innerHTML = zodiacs.map(z =>
+      `<button class="pt-zodiac-btn" data-chi="${z.slug}" onclick="filterByZodiac('${z.slug}', this)">${z.icon} ${z.name}</button>`
+    ).join('');
+
+    // Year grid (1950-2029)
+    const yg = document.getElementById('year-grid');
+    let html = '';
+    for(let y=1950; y<=2029; y++) {
+      const canIdx = ((y-4)%10+10)%10;
+      const can    = PT.CAN_ORDER[canIdx];
+      const el     = PT.CAN_ELEMENT[can];
+      html += `<button class="pt-year-btn ${el}" onclick="filterByYear(${y}, this)">${y}</button>`;
+    }
+    yg.innerHTML = html;
+  }
+
+  /* ===== FIND SIMS ===== */
+  function findSims() {
+    const dob    = document.getElementById('pt-dob').value;
+    const gender = document.querySelector('input[name="pt-gender"]:checked').value;
+    const net    = document.getElementById('pt-net').value;
+    if(!dob) { alert('Vui lòng nhập ngày tháng năm sinh'); return; }
+    const [y,m,d] = dob.split('-').map(Number);
+
+    // Zodiac info display
+    const birth = PT.getBirthInfo(y,m,d);
+    const elCfg = PT.EL_CLR[birth.element] || {};
+    document.getElementById('zodiac-result').innerHTML = `
+      <div class="zodiac-result-card" style="background:linear-gradient(135deg,${elCfg.bg||'#f0f8ff'},white);border:2px solid ${elCfg.border||'#ccc'}">
+        <div class="zodiac-icon-large">${birth.icon}</div>
+        <div class="zodiac-info">
+          <h2 style="color:${elCfg.color}">Tuổi ${birth.animal} – Năm ${birth.can} ${birth.chi}</h2>
+          <div class="z-row">
+            <div class="z-item"><label>Bản mệnh</label>
+              <span class="zodiac-el-badge" style="color:${elCfg.color};border-color:${elCfg.border};background:${elCfg.bg}">${elCfg.icon} ${PT.EL_VI[birth.element]}</span>
+            </div>
+            <div class="z-item"><label>Can Chi</label><span>${birth.can} ${birth.chi}</span></div>
+            <div class="z-item"><label>Con giáp</label><span>${birth.icon} ${birth.animal}</span></div>
+            <div class="z-item"><label>Năm sinh</label><span>${y}</span></div>
+          </div>
+          <div style="margin-top:10px;font-size:13px;color:var(--muted)">
+            Mệnh <strong style="color:${elCfg.color}">${PT.EL_VI[birth.element]}</strong> – Phù hợp nhất với sim có ngũ hành ${getCompatibleElements(birth.element)}
+          </div>
+        </div>
+      </div>`;
+    document.getElementById('zodiac-result').style.display = 'block';
+
+    // Score all sims
+    allResults = PT.findCompatibleSims(y,m,d,gender,{ net: net||undefined });
+    filterEl   = null;
+    ptPage     = 1;
+    clearSidebarSelections();
+    rerenderResults();
+    document.getElementById('pt-filter-area').style.display = 'flex';
+    document.getElementById('pt-placeholder').style.display = 'none';
+    document.getElementById('pt-results').style.display     = 'grid';
+    window.scrollTo({ top: 300, behavior:'smooth' });
+  }
+
+  function getCompatibleElements(el) {
+    const sinh = { moc:'hoa', hoa:'tho', tho:'kim', kim:'thuy', thuy:'moc' };
+    return `<strong style="color:var(--green)">${PT.EL_VI[el]}</strong> hoặc <strong style="color:#2196F3">${PT.EL_VI[sinh[el]]||''}</strong>`;
+  }
+
+  function rerenderResults() {
+    let list = [...allResults];
+    const sort  = document.getElementById('sort-pt').value;
+    const price = document.getElementById('price-pt').value;
+    if(filterEl) list = list.filter(s=>s.ptSection2 && s.ptSection2.simEl===filterEl);
+    if(price) {
+      const [lo,hi] = price.split('-').map(Number);
+      list = list.filter(s=>s.price>=lo && s.price<=hi);
+    }
+    if(sort==='price_asc')  list.sort((a,b)=>a.price-b.price);
+    if(sort==='price_desc') list.sort((a,b)=>b.price-a.price);
+
+    const total   = list.length;
+    const maxPage = Math.ceil(total/PT_PER_PAGE);
+    ptPage        = Math.min(ptPage, Math.max(1,maxPage));
+    const slice   = list.slice((ptPage-1)*PT_PER_PAGE, ptPage*PT_PER_PAGE);
+
+    document.getElementById('result-count-pt').innerHTML = `Tìm thấy <strong style="color:var(--red)">${total}</strong> sim`;
+
+    const dob    = document.getElementById('pt-dob').value;
+    const gender = document.querySelector('input[name="pt-gender"]:checked').value;
+    const [y,m,d] = dob.split('-').map(Number);
+
+    document.getElementById('pt-results').innerHTML = slice.map(s => renderSimCard(s,y,m,d,gender)).join('');
+    renderPtPagination(maxPage);
+  }
+
+  function renderSimCard(s,y,m,d,gender) {
+    const net  = NETWORKS[s.net]  || {};
+    const type = SIM_TYPES[s.type]|| {};
+    const pct  = savePct(s.origPrice, s.price);
+    const score= s.ptScore || 0;
+    const scoreColor = score>=75?'#22c55e':score>=50?'#f59e0b':'#ef4444';
+    const verdict    = score>=75?'Đại Cát':score>=60?'Cát':score>=45?'Bình':'Kém';
+    const rel  = s.ptSection2 ? s.ptSection2.rel : null;
+
+    // Âm dương
+    const digits = s.num.replace(/\D/g,'').split('').map(Number);
+    const odd = digits.filter(x=>x%2!==0).length;
+    const even= digits.length - odd;
+
+    // Analysis snippets
+    const queTxt = rel ? `<p><strong>Quẻ chủ (${rel.label}):</strong> ${rel.desc.substring(0,80)}...</p>` : '';
+
+    return `<div class="pt-sim-card" onclick="window.location='sim.html?id=${s.id}'">
+      <div class="pt-sim-card-top">
+        <div>
+          <div class="pt-sim-card-num ${s.type}">${s.num}</div>
+          <div style="margin-top:3px;display:flex;gap:4px;flex-wrap:wrap">
+            <span class="sim-type-tag" style="background:${type.color}22;color:${type.color};border:1px solid ${type.color}44;font-size:10px">${type.label||''}</span>
+            ${s.badge?`<span class="badge badge-${s.badge.toLowerCase()}" style="font-size:9px">${s.badge}</span>`:''}
+          </div>
+        </div>
+        <div style="text-align:right">
+          <div class="pt-sim-card-price">${fmtPrice(s.price)}₫</div>
+          <div class="pt-sim-card-orig">${fmtPrice(s.origPrice)}₫ (-${pct}%)</div>
+        </div>
+      </div>
+
+      <div class="pt-sim-scores">
+        <div class="pt-score-chip">
+          <label>Số Âm–Dương</label>
+          <span>${odd} – ${even}</span>
+        </div>
+        <div class="pt-score-chip">
+          <label>Tổng nút</label>
+          <span style="color:var(--blue)">${PT.digitalRoot(digits.reduce((a,b)=>a+b,0))}</span>
+        </div>
+        <div class="pt-score-chip">
+          <label>Hợp mệnh</label>
+          <span style="color:${scoreColor}">${s.ptSection2?PT.EL_VI[s.ptSection2.simEl]:'--'}</span>
+        </div>
+        <div class="pt-score-chip">
+          <label>Phong thủy</label>
+          <span style="color:${scoreColor};font-size:15px">${score}</span>
+        </div>
+        <div class="pt-score-chip">
+          <label>&nbsp;</label>
+          <span style="font-size:10px;font-weight:800;color:${scoreColor}">${verdict}</span>
+        </div>
+      </div>
+
+      <div class="pt-sim-analysis">
+        ${queTxt}
+        <p><strong>Nhà mạng:</strong> <span style="color:${net.color}">${net.name}</span> &nbsp;|&nbsp; <strong>Điểm đẹp:</strong> ${s.pts}</p>
+      </div>
+
+      <div class="pt-sim-card-actions" onclick="event.stopPropagation()">
+        <a href="tracuuphongthuy.html?sim=${encodeURIComponent(s.num)}&dob=${document.getElementById('pt-dob').value}&gender=${gender}" class="btn-pt-detail">🔍 Phân tích</a>
+        <button class="btn-pt-buy" onclick="openDetail(${s.id},event)">🛒 Đặt mua</button>
+      </div>
+    </div>`;
+  }
+
+  function renderPtPagination(total) {
+    const el = document.getElementById('pt-pagination');
+    el.innerHTML = '';
+    if(total<=1) return;
+    const prev = document.createElement('button');
+    prev.className='page-btn prev'; prev.textContent='‹ Trước';
+    prev.disabled = ptPage<=1;
+    prev.onclick = ()=>{ ptPage--; rerenderResults(); window.scrollTo({top:200,behavior:'smooth'}); };
+    el.appendChild(prev);
+    for(let i=1;i<=total;i++){
+      const btn=document.createElement('button');
+      btn.className='page-btn'+(i===ptPage?' active':'');
+      btn.textContent=i;
+      btn.onclick=(()=>{ const p=i; return ()=>{ ptPage=p; rerenderResults(); window.scrollTo({top:200,behavior:'smooth'}); }; })();
+      el.appendChild(btn);
+    }
+    const next=document.createElement('button');
+    next.className='page-btn next'; next.textContent='Tiếp ›';
+    next.disabled=ptPage>=total;
+    next.onclick=()=>{ ptPage++; rerenderResults(); window.scrollTo({top:200,behavior:'smooth'}); };
+    el.appendChild(next);
+  }
+
+  /* ===== SIDEBAR FILTERS ===== */
+  function clearSidebarSelections() {
+    document.querySelectorAll('.pt-el-btn').forEach(b=>b.classList.remove('active'));
+    document.querySelectorAll('.pt-zodiac-btn').forEach(b=>b.classList.remove('active'));
+    document.querySelectorAll('.pt-year-btn').forEach(b=>b.classList.remove('active'));
+  }
+
+  function filterByElement(el) {
+    filterEl = filterEl===el ? null : el;
+    document.querySelectorAll('.pt-el-btn').forEach(b=>b.classList.remove('active'));
+    if(filterEl) document.getElementById('el-'+el).classList.add('active');
+    ptPage = 1;
+    if(allResults.length) rerenderResults();
+    else { runSidebarSearch(el, 'element'); }
+  }
+
+  function filterByZodiac(chiSlug, btn) {
+    clearSidebarSelections();
+    if(btn) btn.classList.add('active');
+    // Find a year for this chi (e.g., most recent)
+    let year = 2024;
+    for(let y=2024;y>=1950;y--) {
+      if(PT.getChiLabel ? PT.CHI_SLUG[((y-4)%12+12)%12]===chiSlug : false) { year=y; break; }
+      const chiIdx = ((y-4)%12+12)%12;
+      if(PT.CHI_SLUG[chiIdx]===chiSlug) { year=y; break; }
+    }
+    document.getElementById('pt-dob').value = year+'-01-01';
+    findSims();
+  }
+
+  function filterByYear(year, btn) {
+    clearSidebarSelections();
+    if(btn) btn.classList.add('active');
+    document.getElementById('pt-dob').value = year+'-06-15';
+    findSims();
+  }
+
+  function runSidebarSearch(val, type) {
+    // Fallback: just run with current dob or default
+    const dob = document.getElementById('pt-dob').value || '1990-01-01';
+    document.getElementById('pt-dob').value = dob;
+    findSims();
+    if(type==='element') {
+      filterEl = val;
+      setTimeout(()=>rerenderResults(), 50);
+    }
+  }
+
+  /* ===== TRACUU QUICK LINK ===== */
+  document.getElementById('tracuu-sim').addEventListener('input', function(){
+    const dob    = document.getElementById('pt-dob').value || '';
+    const gender = document.querySelector('input[name="pt-gender"]:checked').value;
+    const sim    = this.value;
+    const params = new URLSearchParams({ sim, dob, gender });
+    document.getElementById('tracuu-link').href = `tracuuphongthuy.html?${params}`;
+  });
+
+  /* ===== DETAIL MODAL ===== */
+  function openDetail(id,e) {
+    if(e) e.stopPropagation();
+    const s=SIM_DATA.find(x=>x.id===id); if(!s) return;
+    const net=NETWORKS[s.net]||{}, type=SIM_TYPES[s.type]||{};
+    document.getElementById('d-num').textContent = s.num;
+    document.getElementById('d-price').innerHTML = fmtFull(s.price)+' <small style="text-decoration:line-through;color:rgba(255,255,255,.5)">'+fmtFull(s.origPrice)+'</small>';
+    document.getElementById('d-net').innerHTML   = `<span class="net-badge" style="background:${net.bg};color:${net.color}">${net.name}</span>`;
+    document.getElementById('d-type').innerHTML  = `<span class="tag-pill">${type.label||''}</span>`;
+    document.getElementById('d-save').innerHTML  = `<span class="price-save">🎁 -${savePct(s.origPrice,s.price)}%</span>`;
+    document.getElementById('d-total').textContent = fmtFull(s.price);
+    document.getElementById('similar-list').innerHTML = SIM_DATA.filter(x=>x.id!==id&&x.net===s.net).slice(0,4).map(x=>{
+      const xn=NETWORKS[x.net]||{};
+      return `<div class="similar-item" onclick="openDetail(${x.id})"><div><div class="similar-num">${x.num}</div><div class="similar-net">${xn.name}</div></div><div class="similar-price">${fmtFull(x.price)}</div></div>`;
+    }).join('');
+    document.getElementById('detail-modal').classList.add('open');
+    document.body.style.overflow='hidden';
+  }
+  function closeDetail() {
+    document.getElementById('detail-modal').classList.remove('open');
+    document.body.style.overflow='';
+  }
+
+  /* ===== INIT ===== */
+  renderSidebarGrids();
+
+  // Auto-search from URL params
+  const urlP = new URLSearchParams(location.search);
+  if(urlP.get('dob')) {
+    document.getElementById('pt-dob').value = urlP.get('dob');
+    if(urlP.get('gender')) {
+      document.querySelector(`input[name="pt-gender"][value="${urlP.get('gender')}"]`).checked=true;
+    }
+    findSims();
+  }
+</script>
+</body>
+</html>
